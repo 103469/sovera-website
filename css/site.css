@@ -614,3 +614,14 @@ button{font:inherit}
 
 /* team zonder foto's */
 .member{grid-template-columns:1fr;align-items:start}.member+.member{margin-top:0}.member p{max-width:46ch}
+
+/* 08 contact: donker i.p.v. fel groen vlak */
+.contact{background:var(--ink2);color:var(--cream)}
+.contact .kick b{background:var(--lime);color:var(--ink)}
+.contact__text p{color:#C8C4BB}
+.contact__direct .tel{color:var(--cream);border-bottom-color:var(--lime)}
+.contact__direct a{color:var(--cream)}
+.contact .btn--wa{background:var(--lime);color:var(--ink)}
+.contact .btn--wa::before{background:var(--cream)}
+.form{background:var(--ink3);box-shadow:inset 0 0 0 1px var(--line-d),0 50px 100px -40px rgba(0,0,0,.7)}
+.form .field input,.form .field textarea{background:var(--ink2)}
