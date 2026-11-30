@@ -611,3 +611,6 @@ button{font:inherit}
   .comp__phone{width:170px;height:348px;border-radius:28px;padding:7px;left:-24px}
   .comp__phone .scr{border-radius:22px}
 }
+
+/* team zonder foto's */
+.member{grid-template-columns:1fr;align-items:start}.member+.member{margin-top:0}.member p{max-width:46ch}
