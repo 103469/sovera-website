@@ -190,7 +190,6 @@
   }
   function endpoint() {
     var e = cfg.formEndpoint || '';
-    if (/formsubmit\.co\//.test(e) && !/\/ajax\//.test(e)) e = e.replace('formsubmit.co/', 'formsubmit.co/ajax/');
     return e;
   }
   function fallbackMsg(d) {
@@ -209,8 +208,9 @@
     var typing = bubble('bot', '<span class="sc-dots"><i></i><i></i><i></i></span>', true); typing.classList.add('is-typing'); setChips([]); busy = true;
     var ctl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 15000);
-    var payload = { naam: d.naam, zaak: d.zaak, bereik: d.bereik, Interesse: d.interesse, bericht: 'Aanvraag via de chatassistent op de site.',
-      _subject: 'Nieuwe aanvraag via de Sovera-chat: ' + d.zaak, _template: 'table', _captcha: 'false', _honey: '' };
+    var payload = { Naam: d.naam, Zaak: d.zaak, 'Telefoon of e-mail': d.bereik, Interesse: d.interesse, Bericht: 'Aanvraag via de chatassistent op de site.', Pagina: location.pathname + ' (chat)',
+      access_key: cfg.formKey, subject: 'Nieuwe aanvraag via de Sovera-chat: ' + d.zaak, from_name: 'Sovera-chat' };
+    if (/@/.test(d.bereik || '')) payload.replyto = d.bereik;
     fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), signal: ctl ? ctl.signal : undefined })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
