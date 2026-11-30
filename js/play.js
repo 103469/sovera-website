@@ -7,15 +7,15 @@
   if (cs) {
     const phone = cs.closest('.phone');
     const TYPES = {
-      kapper: { tag: 'Kapsalon · Rotterdam', head: 'Knippen zonder gedoe.', open: 'Nu open · tot 18:00', cta: 'Maak een afspraak',
+      kapper: { tag: 'Kapsalon · Centrum', head: 'Knippen zonder gedoe.', open: 'Nu open · tot 18:00', cta: 'Maak een afspraak',
         rows: [['Knippen heren', '€ 25'], ['Knippen dames', '€ 35'], ['Baard trimmen', '€ 15'], ['Kleuren', 'v.a. € 45']] },
-      snackbar: { tag: 'Snackbar · Rotterdam', head: 'Vers uit de friteuse.', open: 'Nu open · tot 23:00', cta: 'Bestel of bel ons',
+      snackbar: { tag: 'Snackbar · Centrum', head: 'Vers uit de friteuse.', open: 'Nu open · tot 23:00', cta: 'Bestel of bel ons',
         rows: [['Friet klein', '€ 3,20'], ['Kapsalon', '€ 9,90'], ['Kroket', '€ 2,80'], ['Burger', '€ 8,50']] },
-      installateur: { tag: 'Installatie · Rotterdam', head: 'Lekkage? Vandaag nog geregeld.', open: 'Bereikbaar · tot 18:00', cta: 'Vraag een offerte aan',
+      installateur: { tag: 'Installatie · Regio', head: 'Lekkage? Vandaag nog geregeld.', open: 'Bereikbaar · tot 18:00', cta: 'Vraag een offerte aan',
         rows: [['Storing verhelpen', 'v.a. € 85'], ['Cv-onderhoud', '€ 99'], ['Nieuwe cv-ketel', 'offerte'], ['Badkamer', 'offerte']] },
-      winkel: { tag: 'Winkel · Rotterdam', head: 'Gezellig winkelen in de buurt.', open: 'Nu open · tot 18:00', cta: 'Plan je route',
+      winkel: { tag: 'Winkel · Centrum', head: 'Gezellig winkelen in de buurt.', open: 'Nu open · tot 18:00', cta: 'Plan je route',
         rows: [['Ma t/m za', '10:00 – 18:00'], ['Koopavond', 'donderdag'], ['Parkeren', 'voor de deur'], ['Cadeaubon', 'verkrijgbaar']] },
-      coach: { tag: 'Personal training · Rotterdam', head: 'Train met een plan.', open: 'Plekken vrij deze week', cta: 'Plan een proefles',
+      coach: { tag: 'Personal training · Centrum', head: 'Train met een plan.', open: 'Plekken vrij deze week', cta: 'Plan een proefles',
         rows: [['Proefles', 'gratis'], ['1-op-1 training', '€ 55'], ['Duo training', '€ 35 p.p.'], ['Voedingsadvies', '€ 40']] }
     };
     const FONTS = {

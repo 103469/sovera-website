@@ -1,7 +1,7 @@
 {
  "name": "Sovera",
  "short_name": "Sovera",
- "description": "Websites voor ondernemers in Rotterdam",
+ "description": "Websites voor ondernemers in heel Nederland",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
