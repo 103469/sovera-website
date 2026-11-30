@@ -5,121 +5,184 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Voorbeeldwebsite</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--a:#2F6B4F;--a2:#E9F1EC;--ink:#15181A;--mute:#5E6468;--bg:#FAF8F4;--card:#fff;--line:#E6E1D8}
+/* Drie stijlen, gelijk aan de Sovera-demo's: luxe (De Kade), warm (Spoor), vak (Kraan & Ketel) */
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+body{font:17px/1.6 var(--fb);color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.rib{background:#0C100E;color:#EFEBE2;font-size:14px;padding:9px 16px;text-align:center}.rib a{margin-left:6px}
-.rib b{color:#7BD3A6}
-.rib a{color:#EFEBE2;font-weight:600}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
-.logo{font:700 22px/1.1 Fraunces,Georgia,serif;letter-spacing:-.01em;overflow-wrap:anywhere}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 22px;border-radius:12px;background:var(--a);color:#fff;text-decoration:none;font-weight:600;border:2px solid var(--a);white-space:nowrap}
-.btn.o{background:transparent;color:var(--a)}
-.btn.s{height:42px;padding:0 16px;font-size:15px}
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding:40px 0 64px}
-.kick{display:inline-block;font-weight:600;font-size:14px;color:var(--a);background:var(--a2);padding:6px 12px;border-radius:99px;margin-bottom:18px}
-h1{font:700 clamp(38px,6vw,68px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 18px;overflow-wrap:anywhere}
-.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);margin:0 0 26px;max-width:34ch}
+.demo{background:var(--rb);color:var(--rt);font:500 13px/1.4 var(--fb);text-align:center;padding:8px 14px}
+.demo a{color:inherit;font-weight:700;margin-left:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;position:relative;z-index:2}
+.logo{font:var(--lw) 24px/1.1 var(--fh);letter-spacing:var(--ls);overflow-wrap:anywhere;color:var(--navc)}
+.logo small{display:block;font:600 10px/1.4 var(--fb);letter-spacing:.24em;text-transform:uppercase;opacity:.7;margin-top:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:var(--r);background:var(--a);color:var(--aon);text-decoration:none;font:700 var(--bfs)/1 var(--fb);letter-spacing:var(--bls);text-transform:var(--btt);border:2px solid var(--a);white-space:nowrap}
+.btn.o{background:transparent;color:var(--oc);border-color:var(--ob)}
+.btn.sm{height:42px;padding:0 18px}
+.kick{font:600 13px/1.3 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:var(--a2);display:flex;align-items:center;gap:10px;margin:0 0 18px}
+.kick::before{content:"";width:26px;height:2px;background:var(--a2);flex:none}
+h1{font:var(--hw) clamp(44px,7.2vw,90px)/.98 var(--fh);letter-spacing:var(--hls);margin:0 0 22px;overflow-wrap:anywhere}
+h1 em{font-style:var(--emst);color:var(--a2);display:block;font-weight:var(--emw)}
+h2{font:var(--hw) clamp(32px,4.6vw,54px)/1.02 var(--fh);letter-spacing:var(--hls);margin:0 0 12px}
+h2 em{font-style:var(--emst);color:var(--a2);font-weight:var(--emw)}
+.lead{font-size:clamp(18px,1.9vw,20px);color:var(--lc);max-width:36ch;margin:0 0 28px}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
-.rate{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:600}
-.stars{color:#E5A100!important;letter-spacing:2px;font-size:20px}
-.rate span{color:var(--mute);font-weight:500}
-.pic{aspect-ratio:4/5;border-radius:24px;background:var(--a);position:relative;overflow:hidden;display:grid;place-items:center}
-.pic::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.22),transparent 55%),repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 18px)}
-.pic .mono{position:relative;font:700 clamp(90px,14vw,170px)/1 Fraunces,Georgia,serif;color:rgba(255,255,255,.92)}
-.pic .tag{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.95);border-radius:14px;padding:14px 16px;font-size:15px}
-.pic .tag b{display:block;font-size:17px}
-section{padding:64px 0;border-top:1px solid var(--line)}
-h2{font:700 clamp(30px,4vw,44px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0 0 10px}
-.sub{color:var(--mute);margin:0 0 32px;max-width:52ch}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.svc i{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:var(--a2);color:var(--a);font-style:normal;font-weight:700;margin-bottom:14px}
-.svc h3{margin:0 0 4px;font-size:18px}
-.svc p{margin:0;color:var(--mute);font-size:15px}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
-.why b{display:block;font:700 40px/1 Fraunces,Georgia,serif;color:var(--a);margin-bottom:8px}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.box dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0 0 22px}
-.box dt{color:var(--mute)}.box dd{margin:0;font-weight:600;overflow-wrap:anywhere}
-.map{border-radius:18px;background:var(--a2);display:grid;place-items:center;text-align:center;padding:26px;min-height:240px;text-decoration:none;color:var(--a);font-weight:700;font-size:18px;border:1px solid var(--line)}
+.sec{padding:clamp(64px,9vw,110px) 0}
+.sub{color:var(--mute);max-width:50ch;margin:0 0 36px}
+.hero{position:relative;color:var(--hc);background:var(--hbg)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding:30px 24px 80px}
+.hero.photo{min-height:min(88vh,760px);display:flex;flex-direction:column}
+.hero.photo .bgimg{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero.photo .bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,8,.88),rgba(10,9,8,.5) 60%,rgba(10,9,8,.3)),linear-gradient(0deg,rgba(10,9,8,.7),transparent 40%)}
+.hero.photo>.wrap{width:100%}.hero.photo .grid{flex:1;align-items:end;grid-template-columns:minmax(0,1fr)}
+.hero>*{position:relative}
+.vis{position:relative}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;background:var(--a3);overflow:hidden;display:grid;place-items:center;position:relative}
+.box{aspect-ratio:4/5;background:var(--a3);overflow:hidden;display:grid;place-items:center;position:relative}
+.arch::before,.box::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 22px)}
+.mono{position:relative;font:var(--hw) clamp(110px,15vw,200px)/1 var(--fh);color:var(--mc)}
+.badge{position:absolute;left:-26px;bottom:44px;width:128px;height:128px;border-radius:50%;background:var(--bd);color:var(--bdt);display:grid;place-content:center;text-align:center;font:600 14px/1.25 var(--fb);padding:14px}
+.badge b{display:block;font:var(--hw) 30px/1 var(--fh);margin-bottom:4px}
+.flag{position:absolute;left:-22px;top:30px;background:var(--a2);color:var(--a2on);padding:14px 18px;max-width:210px;font:600 14px/1.3 var(--fb)}
+.flag b{display:block;font:800 34px/1 var(--fh)}
+.rate{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:600;font-size:15px;flex-wrap:wrap}
+.stars{color:var(--star);letter-spacing:2px;font-size:19px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);background:var(--sbg)}
+.stats div{padding:24px 26px;border-left:1px solid var(--line);display:flex;gap:12px;align-items:center}
+.stats div:first-child{border-left:0}
+.stats b{font:var(--hw) 34px/1 var(--fh);color:var(--sc)}
+.stats span{font-size:14px;color:var(--mute);line-height:1.3}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.mi{padding:22px 0;border-bottom:1px solid var(--line)}
+.mi .row{display:flex;align-items:baseline;gap:12px}
+.mi h3{font:var(--h3w) 24px/1.2 var(--fh);margin:0;letter-spacing:var(--hls)}
+.mi .dots{flex:1;border-bottom:1px dotted var(--line2);transform:translateY(-6px);min-width:16px}
+.mi .ask{font:600 12px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--a2);white-space:nowrap}
+.mi p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--cbg);border:1px solid var(--line);padding:26px;border-radius:var(--r)}
+.card i{display:grid;place-items:center;width:44px;height:44px;background:var(--a2);color:var(--a2on);font:800 18px/1 var(--fh);font-style:normal;margin-bottom:16px;border-radius:var(--r)}
+.card h3{font:var(--h3w) 20px/1.2 var(--fh);margin:0 0 6px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.alt{background:var(--altbg);color:var(--altc)}
+.quote{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
+.quote blockquote{margin:0;font:var(--qw) clamp(28px,3.6vw,44px)/1.15 var(--fh);letter-spacing:var(--hls)}
+.quote blockquote em{color:var(--qa);font-style:var(--emst)}
+.facts{display:grid;gap:14px}
+.facts div{border-top:1px solid var(--altl);padding-top:12px;color:var(--altm)}
+.facts b{display:block;font:var(--hw) 40px/1 var(--fh);color:var(--qa)}
+.ph{aspect-ratio:3/2;background:var(--a3);display:grid;place-items:center;color:var(--mc);font:600 15px/1.4 var(--fb);text-align:center;padding:20px;position:relative;overflow:hidden;border-radius:var(--pr)}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px)}
+.ph span{position:relative}
+.gal{display:grid;grid-template-columns:2fr 1fr;gap:14px}.gal .ph:first-child{grid-row:span 2;aspect-ratio:auto;min-height:100%}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.cbox{background:var(--cbg);border:1px solid var(--line);padding:30px;border-radius:var(--pr)}
+.cbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 22px;margin:0 0 26px}
+.cbox dt{color:var(--mute)}.cbox dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.cbox .btn.o{color:var(--ink);border-color:var(--ink)}
+.map{background:var(--a3);display:grid;place-items:center;text-align:center;padding:30px;min-height:260px;text-decoration:none;color:var(--mc);font:600 19px/1.3 var(--fh);border-radius:var(--pr);position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--mapl) 1px,transparent 1px),linear-gradient(90deg,var(--mapl) 1px,transparent 1px);background-size:38px 38px}
+.map span{position:relative}
 .map svg{display:block;margin:0 auto 10px}
-footer{padding:34px 0 90px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:none;gap:8px;z-index:5}
+footer{padding:36px 0 100px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--barbg);border-top:1px solid var(--line);padding:10px 14px;display:none;gap:8px;z-index:5}
 .bar .btn{flex:1;height:48px}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:20px}.pic{aspect-ratio:16/11}.grid{grid-template-columns:1fr 1fr}.why,.contact{grid-template-columns:1fr}.bar{display:flex}nav .btn{display:none}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.bar .btn.o{color:var(--ink);border-color:var(--ink)}
+@media(max-width:860px){.hero .grid,.quote,.contact{grid-template-columns:1fr}.hero .grid{gap:34px;padding-bottom:64px}.arch,.box{aspect-ratio:auto;height:300px;width:100%}.arch{border-radius:200px 200px 16px 16px}.badge{left:auto;right:12px;bottom:-34px;width:112px;height:112px}.flag{left:12px;top:12px}.menu{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.gal{grid-template-columns:1fr 1fr}.gal .ph:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:3/2}.bar{display:flex}nav .btn{display:none}.hero.photo{min-height:620px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.stats div{padding:16px;flex-direction:column;align-items:flex-start;gap:4px}.stats b{font-size:28px}.wrap{padding:0 18px}.hero .grid{padding:20px 18px 60px}}
 </style>
 </head>
 <body>
-<div class="rib">Dit is een <b>voorbeeld</b> dat Sovera maakte voor <span id="ribName">jullie zaak</span>. Eerst zien, dan betalen. <a href="https://wa.me/31630743596" target="_blank" rel="noopener">Reageer via WhatsApp</a></div>
-<div class="wrap">
-  <nav><div class="logo" id="logo">Jullie zaak</div><a class="btn s" id="navCall" href="#contact">Bel ons</a></nav>
-  <div class="hero">
+<div class="demo">Dit is een voorbeeld dat Sovera maakte voor <span id="ribName">jullie zaak</span>. Eerst zien, dan betalen.<a href="https://wa.me/31630743596" target="_blank" rel="noopener">Reageer via WhatsApp</a></div>
+<header class="hero" id="hero">
+  <div class="bgimg" id="bgimg" hidden></div>
+  <div class="wrap"><nav><div class="logo" id="logo"></div><a class="btn sm" id="navCall" href="#contact">Bel ons</a></nav></div>
+  <div class="wrap grid" style="padding-left:24px;padding-right:24px">
     <div>
-      <span class="kick" id="kick">In de buurt</span>
-      <h1 id="h1">Jullie zaak</h1>
+      <p class="kick" id="kick"></p>
+      <h1 id="h1"></h1>
       <p class="lead" id="lead"></p>
       <div class="cta"><a class="btn" id="cCall" href="#contact">Bel direct</a><a class="btn o" id="cRoute" href="#contact" target="_blank" rel="noopener">Route plannen</a></div>
-      <div class="rate" id="rate" hidden><span class="stars" id="stars">★★★★★</span><span id="rateTxt"></span></div>
+      <div class="rate" id="rate" hidden><span class="stars" id="stars"></span><span id="rateTxt"></span></div>
     </div>
-    <div class="pic" aria-hidden="true"><div class="mono" id="mono">S</div><div class="tag"><b id="tagT"></b><span id="tagS"></span></div></div>
+    <div class="vis" id="vis"></div>
   </div>
-</div>
-<section><div class="wrap"><h2 id="svcH">Wat wij doen</h2><p class="sub" id="svcS"></p><div class="grid" id="svc"></div></div></section>
-<section><div class="wrap"><h2>Waarom bij ons</h2><p class="sub">Klanten komen terug. Dat zeggen ze zelf op Google.</p><div class="why" id="why"></div></div></section>
-<section id="contact"><div class="wrap"><h2>Langskomen of bellen</h2><p class="sub">We helpen je graag. Bel even of loop binnen.</p>
-  <div class="contact"><div class="box"><dl id="facts"></dl><div class="cta" id="cBtns"></div></div><a class="map" id="map" target="_blank" rel="noopener"><span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bekijk op Google Maps</span></a></div>
+</header>
+<div class="stats" id="stats" hidden></div>
+<section class="sec"><div class="wrap"><p class="kick">Wat wij doen</p><h2 id="svcH"></h2><p class="sub">Vraag gerust naar de mogelijkheden en prijzen. We denken met je mee.</p><div id="svc"></div></div></section>
+<section class="sec alt"><div class="wrap quote"><blockquote id="quote"></blockquote><div class="facts" id="facts2"></div></div></section>
+<section class="sec"><div class="wrap"><p class="kick">Binnenkijken</p><h2>Zo ziet het <em>eruit</em></h2><p class="sub">Hier komen jullie eigen foto's: de zaak, het team en jullie werk.</p><div class="gal" id="gal"></div></div></section>
+<section class="sec" id="contact" style="padding-top:0"><div class="wrap"><p class="kick">Contact</p><h2>Langskomen <em>of bellen</em></h2><p class="sub">Bel even of loop binnen. We helpen je graag.</p>
+  <div class="contact"><div class="cbox"><dl id="facts"></dl><div class="cta" id="cBtns"></div></div><a class="map" id="map" target="_blank" rel="noopener"><span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bekijk op Google Maps</span></a></div>
 </div></section>
-<footer><div class="wrap"><span id="foot"></span> · Voorbeeldwebsite gemaakt door <a href="https://soverawebdesign.nl" target="_blank" rel="noopener">Sovera</a>. Openingstijden, foto's en teksten passen we samen met jullie aan.</div></footer>
+<footer><div class="wrap"><span id="foot"></span> · Voorbeeldwebsite gemaakt door <a href="https://soverawebdesign.nl" target="_blank" rel="noopener">Sovera</a>. Teksten, foto's, prijzen en openingstijden maken we samen met jullie.</div></footer>
 <div class="bar" id="bar"></div>
 <script>
 {
 const q=new URLSearchParams(location.search);
 const clean=(v,max)=>String(v||'').replace(/[\u0000-\u001f]/g,'').trim().slice(0,max);
 const n=clean(q.get('n'),80)||'Jullie zaak',b=clean(q.get('b'),40),r=parseInt(q.get('r'),10)||0,s=parseFloat(String(q.get('s')||'').replace(',','.'))||0,t=clean(q.get('t'),20),a=clean(q.get('a'),120);
-const P={
- Kleermaker:['#7A3B2E','#F5E9E4','Kleding vermaken en herstellen','Te lange broek, kapotte rits of een jas die beter moet zitten? Wij maken het weer als nieuw.',[['Broeken inkorten','Netjes op maat, vaak dezelfde week klaar.'],['Ritsen vervangen','Jassen, broeken, tassen en meer.'],['Kleding vermaken','Innemen, uitleggen, korter of langer.'],['Jassen herstellen','Voering, knopen en scheuren.'],['Gelegenheidskleding','Pakken en jurken perfect passend.'],['Gordijnen','Inkorten en zomen op maat.']]],
- Pedicure:['#2D6A73','#E4F1F2','Gezonde, verzorgde voeten','Rustige behandeling door een ervaren pedicure. Voor iedereen, ook voor diabetische en gevoelige voeten.',[['Basisbehandeling','Nagels, eelt en een verzorgende afsluiting.'],['Medische pedicure','Voor diabetes en reuma.'],['Likdoorns en eelt','Pijnloos verwijderen.'],['Ingegroeide nagels','Deskundig behandelen.'],['Voetmassage','Ontspannen na een lange dag.'],['Advies','Over schoenen en verzorging thuis.']]],
- Bloemist:['#8A3A5C','#F6E6EE','Verse bloemen voor elk moment','Boeketten, bruidswerk en rouwwerk, met liefde gemaakt. Ook bezorgd.',[['Boeketten','Elke dag vers samengesteld.'],['Bezorgen','Verras iemand, wij brengen het.'],['Bruidswerk','Bruidsboeket en corsages.'],['Rouwwerk','Met zorg en aandacht gemaakt.'],['Zakelijk','Bloemen voor kantoor en balie.'],['Planten','Voor binnen en buiten.']]],
- Grillroom:['#A0441E','#F8E8DF','Vers van de grill','Döner, shoarma, pizza en schotels. Ter plekke, afhalen of bezorgd.',[['Döner & shoarma','Vers gesneden van het spit.'],['Pizza','Uit de oven, ruim belegd.'],['Schotels','Met friet, salade en saus.'],['Broodjes','Snel en lekker voor onderweg.'],['Afhalen','Bel even, dan staat het klaar.'],['Bezorgen','Warm bij je thuis.']]],
- Fietsenmaker:['#2E5E8C','#E5EEF7','Je fiets weer als nieuw','Reparatie, onderhoud en e-bikes. Snel geholpen, eerlijke prijs.',[['Reparatie','Lekke band, remmen, verlichting.'],['Onderhoudsbeurt','Je fiets weer soepel en veilig.'],['E-bike service','Accu, motor en software.'],['Verkoop','Nieuw en gebruikt.'],['Onderdelen','Sloten, banden, tassen.'],['Klaar terwijl je wacht','Voor kleine reparaties.']]],
- Bakker:['#8C5A24','#F7EDE0','Elke dag vers gebakken','Brood, gebak en taarten uit eigen bakkerij. Gewoon zoals het hoort.',[['Brood','Elke ochtend vers uit de oven.'],['Gebak','Voor bij de koffie of als traktatie.'],['Taarten op bestelling','Voor verjaardag of feest.'],['Broodjes','Belegd voor onderweg.'],['Koffie','Neem even de tijd.'],['Catering','Voor kantoor of familie.']]],
- Nagelstudio:['#9B3D6B','#F7E6EF','Mooie nagels die blijven zitten','Gellak, BIAB, acryl en nail art. Netjes, hygiënisch en met aandacht.',[['Gellak','Glans die weken blijft.'],['BIAB','Sterke, natuurlijke nagels.'],['Acryl','Lengte en vorm naar wens.'],['Nail art','Van subtiel tot opvallend.'],['Manicure','Verzorgde handen.'],['Pedicure','Ook je voeten verwennen.']]],
- Schoonheidssalon:['#7B4A7E','#F2E8F3','Tijd voor jezelf','Gezichtsbehandelingen, wimpers, wenkbrauwen en meer. Even helemaal ontspannen.',[['Gezichtsbehandeling','Afgestemd op jouw huid.'],['Wimpers','Lifting en extensions.'],['Wenkbrauwen','Epileren, harsen, verven.'],['Harsen','Glad voor weken.'],['Massage','Ontspanning van top tot teen.'],['Make-up','Voor een feest of bruiloft.']]],
- Schoenmaker:['#5B4632','#EFE9E2','Vakwerk voor schoenen en tassen','Hakken, zolen, sleutels en meer. Vakkundig en snel.',[['Hakken en zolen','Je favoriete schoenen langer mee.'],['Sleutels bijmaken','Terwijl je wacht.'],['Tassen herstellen','Hengsels, ritsen, naden.'],['Ritsen','In schoenen en laarzen.'],['Poetsen','Weer als nieuw.'],['Graveren','Een persoonlijk cadeau.']]],
- Barbershop:['#1F2A33','#E6EBEF','Fresh cut, elke keer','Knippen, fades en baarden door barbers die weten wat ze doen. Loop binnen of bel even.',[['Knippen','Klassiek of modern.'],['Fade','Strak en netjes afgewerkt.'],['Baard','Trimmen, vormen en verzorgen.'],['Scheren','Met hete handdoek.'],['Kinderen','Ook de kleintjes welkom.'],['Styling','Producten en advies.']]],
- Telefoonreparatie:['#264E86','#E5ECF7','Telefoon kapot? Vaak vandaag nog klaar','Schermen, batterijen en meer. Snel, met garantie en een eerlijke prijs.',[['Scherm vervangen','Vaak binnen een uur.'],['Batterij','Weer een hele dag mee.'],['Laadpoort','Laadt weer zoals het hoort.'],['Waterschade','We kijken wat er te redden is.'],['Tablets','Ook iPads en tablets.'],['Accessoires','Hoesjes, glas en opladers.']]],
- Rijschool:['#2F5D50','#E4EFEB','Slagen in één keer','Rustige instructeurs, duidelijke lessen en een plan dat bij jou past.',[['Proefles','Kennismaken en kijken wat je nodig hebt.'],['Rijlessen','In je eigen tempo.'],['Pakketten','Voordelig met examen erbij.'],['Examentraining','Klaar voor de grote dag.'],['Opfriscursus','Weer zelfverzekerd op de weg.'],['Theorie','Tips om te slagen.']]],
- Hondentrimsalon:['#6B5A2A','#F3EEDC','Een frisse, blije hond','Trimmen, wassen en verzorgen, met geduld en liefde voor dieren.',[['Trimmen','Model naar ras of wens.'],['Wassen en föhnen','Fris en zacht.'],['Nagels knippen','Rustig en voorzichtig.'],['Plukken','Voor ruwharige rassen.'],['Puppybeurt','Rustig wennen aan de salon.'],['Vachtadvies','Verzorging thuis.']]],
- Snackbar:['#B23A1E','#FBE9E3','Lekker snel, altijd vers','Friet, snacks en burgers. Afhalen of bezorgd.',[['Friet','Vers gebakken, krokant.'],['Snacks','Alle klassiekers.'],['Burgers','Rijk belegd.'],['Menu’s','Voordelig combineren.'],['Afhalen','Bel, dan staat het klaar.'],['Bezorgen','Warm aan de deur.']]]
+const BASE=location.hostname==='103469.github.io'?'/sovera-voorbeeld-k7x2m9q4/':'/';
+const FONTS={Bodoni:[['bodoni-moda-latin-400-normal',400],['bodoni-moda-latin-400-italic',400,'italic'],['bodoni-moda-latin-600-normal',600]],Manrope:[['manrope-latin-400-normal',400],['manrope-latin-600-normal',600],['manrope-latin-700-normal',700]],Fraunces:[['fraunces-latin-400-normal',400],['fraunces-latin-400-italic',400,'italic'],['fraunces-latin-600-normal',600]],Work:[['work-sans-latin-400-normal',400],['work-sans-latin-500-normal',500],['work-sans-latin-600-normal',600]],Archivo:[['archivo-latin-500-normal',500],['archivo-latin-700-normal',700],['archivo-latin-800-normal',800]],Plex:[['ibm-plex-sans-latin-400-normal',400],['ibm-plex-sans-latin-600-normal',600],['ibm-plex-sans-latin-700-normal',700]]};
+const TH={
+ luxe:{f:['Bodoni','Manrope'],v:{'--bg':'#0E0D0B','--ink':'#EDE6DA','--mute':'#A39B8E','--a':'#C3A066','--aon':'#0E0D0B','--a2':'#C3A066','--a2on':'#0E0D0B','--a3':'#211E1A','--line':'#2A2621','--line2':'#4A443B','--hbg':'#0E0D0B','--hc':'#EDE6DA','--lc':'#CFC6B8','--navc':'#EDE6DA','--oc':'#EDE6DA','--ob':'rgba(237,230,218,.5)','--r':'0','--pr':'0','--bfs':'13px','--bls':'.16em','--btt':'uppercase','--hw':'400','--hls':'-.01em','--emst':'italic','--emw':'400','--h3w':'400','--lw':'400','--ls':'.02em','--qw':'400','--qa':'#8A6A33','--mc':'rgba(195,160,102,.9)','--rb':'#C3A066','--rt':'#0E0D0B','--star':'#C3A066','--sbg':'#171512','--sc':'#C3A066','--cbg':'#171512','--altbg':'#EDE6DA','--altc':'#0E0D0B','--altm':'#5E574D','--altl':'#CBBFAE','--bd':'#C3A066','--bdt':'#0E0D0B','--mapl':'rgba(195,160,102,.12)','--barbg':'#171512'}},
+ warm:{f:['Fraunces','Work'],v:{'--bg':'#F3EADB','--ink':'#2A1F17','--mute':'#7A6A5B','--a':'#B5502B','--aon':'#fff','--a2':'#B5502B','--a2on':'#fff','--a3':'#B5502B','--line':'#E0D2BD','--line2':'#C9B79E','--hbg':'#F3EADB','--hc':'#2A1F17','--lc':'#5A4A3C','--navc':'#2A1F17','--oc':'#2A1F17','--ob':'#2A1F17','--r':'999px','--pr':'18px','--bfs':'15px','--bls':'0','--btt':'none','--hw':'400','--hls':'-.02em','--emst':'italic','--emw':'400','--h3w':'400','--lw':'600','--ls':'-.01em','--qw':'400','--qa':'#E9A27F','--mc':'rgba(255,255,255,.9)','--rb':'#2E3826','--rt':'#F3EADB','--star':'#B5502B','--sbg':'#EADDC8','--sc':'#B5502B','--cbg':'#FBF6EE','--altbg':'#2E3826','--altc':'#F3EADB','--altm':'#C9C2B2','--altl':'#4A5640','--bd':'#2E3826','--bdt':'#F3EADB','--mapl':'rgba(255,255,255,.12)','--barbg':'#FBF6EE'}},
+ vak:{f:['Archivo','Plex'],v:{'--bg':'#FFFFFF','--ink':'#0E1A2E','--mute':'#5B6B82','--a':'#FFC530','--aon':'#0E1A2E','--a2':'#FFC530','--a2on':'#0E1A2E','--a3':'#16305A','--line':'#DCE3EC','--line2':'#B9C5D4','--hbg':'#0F2240','--hc':'#FFFFFF','--lc':'#C3CEDD','--navc':'#FFFFFF','--oc':'#FFFFFF','--ob':'rgba(255,255,255,.6)','--r':'2px','--pr':'2px','--bfs':'15px','--bls':'0','--btt':'none','--hw':'800','--hls':'-.025em','--emst':'normal','--emw':'800','--h3w':'700','--lw':'800','--ls':'-.02em','--qw':'700','--qa':'#0F2240','--mc':'rgba(255,255,255,.85)','--rb':'#0E1A2E','--rt':'#FFFFFF','--star':'#FFC530','--sbg':'#FFFFFF','--sc':'#0F2240','--cbg':'#F4F7FB','--altbg':'#E9EEF5','--altc':'#0E1A2E','--altm':'#5B6B82','--altl':'#C9D3E0','--bd':'#FFC530','--bdt':'#0E1A2E','--mapl':'rgba(255,255,255,.08)','--barbg':'#FFFFFF'}}
 };
-const d=P[b]||['#2F6B4F','#E9F1EC','Vakwerk in de buurt','Persoonlijke service en vakmanschap. Kom langs of bel ons.',[['Persoonlijk advies','We denken met je mee.'],['Vakmanschap','Jarenlange ervaring.'],['Snel geholpen','Korte wachttijd.'],['Eerlijke prijs','Geen verrassingen.'],['In de buurt','Makkelijk te bereiken.'],['Vaste klanten','Die komen terug.']]];
-const root=document.documentElement;root.style.setProperty('--a',d[0]);root.style.setProperty('--a2',d[1]);
-const $=id=>document.getElementById(id),set=(id,v)=>{$(id).textContent=v};
+const P={
+ Barbershop:['luxe','barber',['Fresh cut,','elke keer.'],'Knippen, fades en baarden door barbers die weten wat ze doen. Loop binnen of bel even.','Knippen en baard',[['Knippen','Klassiek of modern, met wassen en stylen.'],['Fade','Vanaf nul opgebouwd, scherp afgewerkt.'],['Baard trimmen','In model, strakke lijnen met het mes.'],['Hot towel shave','Warme handdoek, scheren met het mes.'],['Knippen en baard','Het volledige werk in één afspraak.'],['Kids','Rustig aan, ook voor de kleintjes.']]],
+ Kleermaker:['luxe','',['Kleding die weer','perfect past.'],'Te lange broek, kapotte rits of een jas die beter moet zitten? Wij maken het weer als nieuw.','Vermaken en herstellen',[['Broeken inkorten','Netjes op maat, vaak dezelfde week klaar.'],['Ritsen vervangen','Jassen, broeken, tassen en meer.'],['Kleding vermaken','Innemen, uitleggen, korter of langer.'],['Jassen herstellen','Voering, knopen en scheuren.'],['Gelegenheidskleding','Pakken en jurken perfect passend.'],['Gordijnen','Inkorten en zomen op maat.']]],
+ Schoenmaker:['luxe','',['Vakwerk voor','schoenen en tassen.'],'Hakken, zolen, sleutels en meer. Vakkundig en snel, vaak terwijl je wacht.','Ons vakwerk',[['Hakken en zolen','Je favoriete schoenen langer mee.'],['Sleutels bijmaken','Terwijl je wacht.'],['Tassen herstellen','Hengsels, ritsen en naden.'],['Ritsen','In schoenen en laarzen.'],['Poetsen','Weer als nieuw.'],['Graveren','Een persoonlijk cadeau.']]],
+ Nagelstudio:['luxe','',['Nagels die','blijven zitten.'],'Gellak, BIAB, acryl en nail art. Netjes, hygiënisch en met aandacht.','Behandelingen',[['Gellak','Glans die weken blijft.'],['BIAB','Sterke, natuurlijke nagels.'],['Acryl','Lengte en vorm naar wens.'],['Nail art','Van subtiel tot opvallend.'],['Manicure','Verzorgde handen.'],['Pedicure','Ook je voeten verwennen.']]],
+ Schoonheidssalon:['luxe','',['Even helemaal','tijd voor jezelf.'],'Gezichtsbehandelingen, wimpers, wenkbrauwen en meer. Rustig, persoonlijk en met aandacht.','Behandelingen',[['Gezichtsbehandeling','Afgestemd op jouw huid.'],['Wimpers','Lifting en extensions.'],['Wenkbrauwen','Epileren, harsen, verven.'],['Harsen','Glad voor weken.'],['Massage','Ontspanning van top tot teen.'],['Make-up','Voor een feest of bruiloft.']]],
+ Grillroom:['warm','',['Vers van de grill,','elke dag.'],'Döner, shoarma, pizza en schotels. Lekker hier, afhalen of bezorgd.','Van de kaart',[['Döner en shoarma','Vers gesneden van het spit.'],['Pizza','Uit de oven, ruim belegd.'],['Schotels','Met friet, salade en saus.'],['Broodjes','Snel en lekker voor onderweg.'],['Afhalen','Bel even, dan staat het klaar.'],['Bezorgen','Warm bij je thuis.']]],
+ Snackbar:['warm','',['Lekker snel,','altijd vers.'],'Friet, snacks en burgers. Hier eten, afhalen of bezorgd.','Van de kaart',[['Friet','Vers gebakken, krokant.'],['Snacks','Alle klassiekers.'],['Burgers','Rijk belegd.'],['Menu’s','Voordelig combineren.'],['Afhalen','Bel, dan staat het klaar.'],['Bezorgen','Warm aan de deur.']]],
+ Bakker:['warm','',['Elke ochtend','vers gebakken.'],'Brood, gebak en taarten uit eigen bakkerij. Gewoon zoals het hoort.','Uit de bakkerij',[['Brood','Elke ochtend vers uit de oven.'],['Gebak','Voor bij de koffie of als traktatie.'],['Taarten op bestelling','Voor verjaardag of feest.'],['Broodjes','Belegd voor onderweg.'],['Koffie','Neem even de tijd.'],['Catering','Voor kantoor of familie.']]],
+ Bloemist:['warm','',['Verse bloemen','voor elk moment.'],'Boeketten, bruidswerk en rouwwerk, met liefde gemaakt. Ook bezorgd.','Bloemen en meer',[['Boeketten','Elke dag vers samengesteld.'],['Bezorgen','Verras iemand, wij brengen het.'],['Bruidswerk','Bruidsboeket en corsages.'],['Rouwwerk','Met zorg en aandacht gemaakt.'],['Zakelijk','Bloemen voor kantoor en balie.'],['Planten','Voor binnen en buiten.']]],
+ Pedicure:['warm','',['Gezonde voeten,','zonder zorgen.'],'Rustige behandeling door een ervaren pedicure. Ook voor diabetische en gevoelige voeten.','Behandelingen',[['Basisbehandeling','Nagels, eelt en een verzorgende afsluiting.'],['Medische pedicure','Voor diabetes en reuma.'],['Likdoorns en eelt','Pijnloos verwijderen.'],['Ingegroeide nagels','Deskundig behandelen.'],['Voetmassage','Ontspannen na een lange dag.'],['Advies','Over schoenen en verzorging thuis.']]],
+ Hondentrimsalon:['warm','',['Een frisse,','blije hond.'],'Trimmen, wassen en verzorgen, met geduld en liefde voor dieren.','Voor je hond',[['Trimmen','Model naar ras of wens.'],['Wassen en föhnen','Fris en zacht.'],['Nagels knippen','Rustig en voorzichtig.'],['Plukken','Voor ruwharige rassen.'],['Puppybeurt','Rustig wennen aan de salon.'],['Vachtadvies','Verzorging thuis.']]],
+ Telefoonreparatie:['vak','',['Telefoon kapot?','Vaak vandaag klaar.'],'Schermen, batterijen en meer. Snel geholpen, met garantie en een eerlijke prijs.','Reparaties',[['Scherm vervangen','Vaak binnen een uur.'],['Batterij','Weer een hele dag mee.'],['Laadpoort','Laadt weer zoals het hoort.'],['Waterschade','We kijken wat er te redden is.'],['Tablets','Ook iPads en tablets.'],['Accessoires','Hoesjes, glas en opladers.']]],
+ Fietsenmaker:['vak','',['Je fiets weer','als nieuw.'],'Reparatie, onderhoud en e-bikes. Snel geholpen, eerlijke prijs, geen verrassingen.','Werkplaats',[['Reparatie','Lekke band, remmen, verlichting.'],['Onderhoudsbeurt','Je fiets weer soepel en veilig.'],['E-bike service','Accu, motor en software.'],['Verkoop','Nieuw en gebruikt.'],['Onderdelen','Sloten, banden, tassen.'],['Klaar terwijl je wacht','Voor kleine reparaties.']]],
+ Rijschool:['vak','',['Slagen in','één keer.'],'Rustige instructeurs, duidelijke lessen en een plan dat bij jou past.','Lessen en pakketten',[['Proefles','Kennismaken en kijken wat je nodig hebt.'],['Rijlessen','In je eigen tempo.'],['Pakketten','Voordelig, met examen erbij.'],['Examentraining','Klaar voor de grote dag.'],['Opfriscursus','Weer zelfverzekerd op de weg.'],['Theorie','Tips om te slagen.']]]
+};
+const d=P[b]||['vak','',['Vakwerk','in de buurt.'],'Persoonlijke service en vakmanschap. Kom langs of bel ons.','Wat wij doen',[['Persoonlijk advies','We denken met je mee.'],['Vakmanschap','Jarenlange ervaring.'],['Snel geholpen','Korte wachttijd.'],['Eerlijke prijs','Geen verrassingen.'],['In de buurt','Makkelijk te bereiken.'],['Vaste klanten','Die komen terug.']]];
+const th=TH[d[0]];
+let css='';th.f.forEach(fam=>FONTS[fam].forEach(([file,w,st])=>{css+=`@font-face{font-family:${fam};src:url(${BASE}fonts/${file}.woff2) format('woff2');font-weight:${w};font-style:${st||'normal'};font-display:swap}`}));
+css+=`:root{--fh:${th.f[0]},Georgia,serif;--fb:${th.f[1]},system-ui,sans-serif;${Object.entries(th.v).map(([k,v])=>k+':'+v).join(';')}}`;
+const stl=document.createElement('style');stl.textContent=css;document.head.appendChild(stl);
+const $=id=>document.getElementById(id),el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
 const city=(a.split(',').slice(-1)[0]||'').replace(/^\s*\d{4}\s?[A-Z]{2}\s*/,'').trim();
+const sterren=s?String(s).replace('.',','):'';
 document.title=n+(city?' · '+city:'');
-set('ribName',n);set('logo',n);set('h1',n);set('kick',(b||'Lokale zaak')+(city?' in '+city:''));set('lead',d[3]);set('svcH',d[2]);set('svcS','Dit kun je bij ons verwachten.');
-set('mono',(n.match(/[A-Za-zÀ-ÿ0-9]/)||['S'])[0].toUpperCase());set('tagT',r?r+' Google-reviews':n);set('tagS',s?String(s).replace('.',',')+' van de 5 sterren':(city||''));
-if(r&&s){$('rate').hidden=false;$('stars').textContent='★'.repeat(Math.round(s))+'☆'.repeat(5-Math.round(s));set('rateTxt',String(s).replace('.',',')+' uit '+r+' Google-reviews')}
+$('ribName').textContent=n;
+const lg=$('logo');lg.textContent=n;if(d[0]==='luxe')lg.appendChild(el('small','',(b||'')+(city?' · '+city:'')));
+$('kick').textContent=(b||'Lokale zaak')+(city?' · '+city:'');
+const h=$('h1');h.textContent=d[2][0]+' ';h.appendChild(el('em','',d[2][1]));
+$('lead').textContent=d[3];
+if(r&&s){$('rate').hidden=false;$('stars').textContent='★'.repeat(Math.round(s))+'☆'.repeat(5-Math.round(s));$('rateTxt').textContent=sterren+' uit '+r+' Google-reviews'}
+const mono=(n.match(/[A-Za-zÀ-ÿ0-9]/)||['S'])[0].toUpperCase();
+if(d[1]==='barber'){$('hero').classList.add('photo');const bg=$('bgimg');bg.hidden=false;bg.style.backgroundImage=`url(${BASE}demos/foto/barber-hero.jpg)`;$('vis').remove()}
+else{const v=$('vis');const shape=el('div',d[0]==='warm'?'arch':'box');shape.appendChild(el('div','mono',mono));v.appendChild(shape);
+  if(r){if(d[0]==='vak'){const f=el('div','flag');f.appendChild(el('b','',String(r)));f.appendChild(document.createTextNode('Google-reviews van tevreden klanten'));v.appendChild(f)}
+  else{const bd=el('div','badge');bd.appendChild(el('b','',sterren?sterren+'★':String(r)));bd.appendChild(document.createTextNode(r+' reviews'));v.appendChild(bd)}}}
+if(d[0]==='vak'){const S=$('stats');S.hidden=false;[[r||'–','Google-reviews'],[sterren?sterren+'★':'–','gemiddelde score'],[city||'Lokaal','vlakbij'],['Bel','direct geholpen']].forEach(([x,y])=>{const c=el('div');c.appendChild(el('b','',String(x)));c.appendChild(el('span','',y));S.appendChild(c)})}
+$('svcH').textContent=d[4];
+const sv=$('svc');
+if(d[0]==='vak'){sv.className='cards';d[5].forEach(([t1,p],i)=>{const c=el('div','card');c.appendChild(el('i','',String(i+1)));c.appendChild(el('h3','',t1));c.appendChild(el('p','',p));sv.appendChild(c)})}
+else{sv.className='menu';d[5].forEach(([t1,p])=>{const c=el('div','mi'),rw=el('div','row');rw.appendChild(el('h3','',t1));rw.appendChild(el('span','dots'));rw.appendChild(el('span','ask','Vraag ernaar'));c.appendChild(rw);c.appendChild(el('p','',p));sv.appendChild(c)})}
+const qb=$('quote');qb.textContent=r?`${r} klanten gaven ons gemiddeld `:'Bij ons word je ';qb.appendChild(el('em','',r?sterren+' sterren.':'persoonlijk geholpen.'));
+const F2=$('facts2');[[r?String(r):'100%',r?'reviews op Google':'persoonlijke aandacht'],[city||'In de buurt','makkelijk te bereiken']].forEach(([x,y])=>{const c=el('div');c.appendChild(el('b','',x));c.appendChild(document.createTextNode(y));F2.appendChild(c)});
+const G=$('gal');const ph=d[1]==='barber'?['barber-zaak','barber-fade','barber-scheer']:null;
+['De zaak','Ons werk','Het team'].forEach((lab,i)=>{const c=el('div','ph');if(ph){c.style.backgroundImage=`url(${BASE}demos/foto/${ph[i]}.jpg)`;c.style.backgroundSize='cover';c.style.backgroundPosition='center'}else c.appendChild(el('span','','Foto: '+lab.toLowerCase()));G.appendChild(c)});
 const dig=t.replace(/\D/g,''),tel=dig.length>=9?'tel:'+dig:'',mob=/^06\d{8}$/.test(dig);
 const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n+' '+a);
 ['navCall','cCall'].forEach(i=>{if(tel)$(i).href=tel});$('cRoute').href=maps;$('map').href=maps;
-const sv=$('svc');d[4].forEach(([h,p],i)=>{const e=document.createElement('div');e.className='svc';const ic=document.createElement('i');ic.textContent=String(i+1);const H=document.createElement('h3');H.textContent=h;const Pp=document.createElement('p');Pp.textContent=p;e.append(ic,H,Pp);sv.appendChild(e)});
-const W=[[r?String(r):'100%',r?'Google-reviews van echte klanten':'Persoonlijke aandacht'],[s?String(s).replace('.',',')+'★':'Vakwerk',s?'gemiddelde beoordeling':'met oog voor detail'],[city||'Dichtbij','makkelijk te bereiken']];
-W.forEach(([x,y])=>{const e=document.createElement('div');const B=document.createElement('b');B.textContent=x;e.append(B,document.createTextNode(y));$('why').appendChild(e)});
-const F=[['Adres',a||'–'],['Telefoon',t||'–'],['Openingstijden','Zie Google']];F.forEach(([k,v])=>{const dt=document.createElement('dt');dt.textContent=k;const dd=document.createElement('dd');dd.textContent=v;$('facts').append(dt,dd)});
-const mk=(txt,href,o)=>{const e=document.createElement('a');e.className='btn'+(o?' o':'');e.textContent=txt;e.href=href;if(/^https/.test(href)){e.target='_blank';e.rel='noopener'}return e};
-if(tel)$('cBtns').appendChild(mk('Bel '+t,tel));if(mob)$('cBtns').appendChild(mk('WhatsApp','https://wa.me/31'+dig.slice(1),true));
+[['Adres',a||'–'],['Telefoon',t||'–'],['Openingstijden','Zie Google']].forEach(([k,v])=>{$('facts').append(el('dt','',k),el('dd','',v))});
+const mk=(txt,href,o)=>{const e=el('a','btn'+(o?' o':''),txt);e.href=href;if(/^https/.test(href)){e.target='_blank';e.rel='noopener'}return e};
+const cb=$('cBtns');if(tel)cb.appendChild(mk('Bel '+t,tel));if(mob)cb.appendChild(mk('WhatsApp','https://wa.me/31'+dig.slice(1),true));
 if(tel)$('bar').appendChild(mk('Bellen',tel));$('bar').appendChild(mk('Route',maps,true));
-set('foot','© '+new Date().getFullYear()+' '+n);
+$('foot').textContent='© '+new Date().getFullYear()+' '+n;
 }
 </script>
 </body>
