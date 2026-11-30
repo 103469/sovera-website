@@ -81,7 +81,8 @@
     button.disabled = true;
     setStatus('Bezig met versturen...');
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 20000);
+    const timer = setTimeout(() => ctrl.abort(), 75000);
+    const slow = setTimeout(() => setStatus('Nog even geduld, je bericht wordt verstuurd. Dit kan soms een halve minuut duren. Sluit de pagina niet.'), 5000);
     try {
       const res = await fetch(cfg.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: ctrl.signal });
       const out = await res.json().catch(() => ({}));
@@ -101,6 +102,7 @@
       status.appendChild(document.createTextNode(' of bel 06 30743596.'));
     } finally {
       clearTimeout(timer);
+      clearTimeout(slow);
       button.disabled = false;
     }
   });
