@@ -61,27 +61,47 @@
       setStatus('Het formulier is nog niet gekoppeld. Deze site is nog in opbouw.', 'err');
       return;
     }
-    // Gewoon versturen via FormSubmit: de browser gaat even naar FormSubmit en komt daarna terug met #bedankt
-    if (form.querySelector('[name="_honey"]') && form.querySelector('[name="_honey"]').value) return;
-    const add = (name, value) => {
-      let el = form.querySelector('input[name="' + name + '"]');
-      if (!el) { el = document.createElement('input'); el.type = 'hidden'; el.name = name; form.appendChild(el); }
-      el.value = value;
-    };
+    // Versie 8: versturen op de achtergrond (geen omweg via FormSubmit en geen Engelse captcha-pagina)
+    if (form.querySelector('[name="_honey"]') && form.querySelector('[name="_honey"]').value) { setStatus('Bedankt!', 'ok'); return; }
     const zaak = form.elements['zaak'] ? form.elements['zaak'].value.trim() : '';
-    // Versie 7: aangevinkte interesses samenvoegen tot één veld (FormSubmit neemt anders alleen de laatste mee)
-    const boxes = Array.from(form.querySelectorAll('input[name="interesse"]'));
-    const picked = boxes.filter((b) => b.checked).map((b) => b.value);
-    add('Interesse', picked.length ? picked.join(', ') : 'Niet aangegeven');
-    boxes.forEach((b) => { b.disabled = true; });
-    add('_subject', 'Nieuwe aanvraag via de Sovera-site' + (zaak ? ': ' + zaak : '') + (picked.length ? ' (' + picked.join(', ') + ')' : ''));
-    add('_template', 'table');
-    add('_captcha', 'true');
-    add('_next', location.href.split('#')[0] + '#bedankt');
-    form.action = cfg.formEndpoint;
-    form.method = 'POST';
+    const picked = Array.from(form.querySelectorAll('input[name="interesse"]')).filter((b) => b.checked).map((b) => b.value);
+    const data = {
+      Naam: name.value.trim(),
+      Zaak: zaak,
+      'Telefoon of e-mail': reach.value.trim(),
+      Website: form.elements['website'] ? form.elements['website'].value.trim() : '',
+      Interesse: picked.length ? picked.join(', ') : 'Niet aangegeven',
+      Bericht: form.elements['bericht'] ? form.elements['bericht'].value.trim() : '',
+      Pagina: location.pathname,
+      _subject: 'Nieuwe aanvraag via de Sovera-site' + (zaak ? ': ' + zaak : ''),
+      _template: 'table',
+      _captcha: 'false'
+    };
+    if (/@/.test(data['Telefoon of e-mail'])) data._replyto = data['Telefoon of e-mail'];
     button.disabled = true;
     setStatus('Bezig met versturen...');
-    HTMLFormElement.prototype.submit.call(form);
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 20000);
+    try {
+      const res = await fetch(cfg.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), signal: ctrl.signal });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || String(out.success) !== 'true') throw new Error('mislukt');
+      form.reset();
+      setStatus('Bedankt, je bericht is binnen! Jayden neemt binnen 2 werkdagen contact met je op. Liever sneller? Bel of app 06 30743596.', 'ok');
+    } catch (err) {
+      // Lukt het niet? Dan niet laten hangen: meteen via WhatsApp met het bericht al ingevuld
+      const txt = 'Hoi Sovera! Ik ben ' + data.Naam + (zaak ? ' van ' + zaak : '') + '. ' + (data.Bericht || 'Ik wil graag meer weten.') + ' Bereikbaar via: ' + data['Telefoon of e-mail'];
+      status.className = 'form__status err';
+      status.textContent = 'Versturen lukt nu even niet. ';
+      const a = document.createElement('a');
+      a.href = 'https://wa.me/' + (cfg.whatsapp || '31630743596') + '?text=' + encodeURIComponent(txt);
+      a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = 'Stuur je bericht via WhatsApp';
+      status.appendChild(a);
+      status.appendChild(document.createTextNode(' of bel 06 30743596.'));
+    } finally {
+      clearTimeout(timer);
+      button.disabled = false;
+    }
   });
 })();
