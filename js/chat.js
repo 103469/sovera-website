@@ -86,7 +86,7 @@
   var box = document.createElement('div');
   box.className = 'sc';
   box.innerHTML =
-    '<button class="sc-launch" type="button" aria-expanded="false" aria-controls="sc-panel">' + ICON + '<span>Vraag het ons</span></button>' +
+    '<button class="sc-launch" type="button" aria-expanded="false" aria-controls="sc-panel" aria-label="Chat: vraag het ons">' + ICON + '<span>Vraag het ons</span></button>' +
     '<div class="sc-teaser" hidden><button type="button" class="sc-teaser__t">Vragen over prijs of doorlooptijd? Vraag het hier.</button><button type="button" class="sc-teaser__x" aria-label="Sluiten">×</button></div>' +
     '<section class="sc-panel" id="sc-panel" role="dialog" aria-label="Sovera-assistent" hidden>' +
       '<header class="sc-head"><span class="sc-av" aria-hidden="true">S</span><div class="sc-ttl"><b>Sovera-assistent</b><small>Automatische antwoorden, geen mens</small></div><button class="sc-x" type="button" aria-label="Chat sluiten">×</button></header>' +

@@ -868,3 +868,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 }
 h1,h2,h3{letter-spacing:-.04em}
 .eyebrow,.label{font-weight:600;letter-spacing:.06em}
+
+/* monkeytest 30-11: leesbaarheid en tikvlakken op telefoon */
+@media (max-width:600px){.label,.demo__note{font-size:12px}.foot__links a{display:inline-block;padding:10px 0}}

@@ -628,3 +628,6 @@ button{font:inherit}
 .story .contact-line{grid-column:1/-1;align-self:start}
 .contact+.check{border-top:1px solid var(--line-d)}
 
+
+/* monkeytest 30-11: leesbaarheid en tikvlakken op telefoon */
+@media (max-width:600px){.label,.demo__note{font-size:12px}.foot__links a{display:inline-block;padding:10px 0}}

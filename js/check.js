@@ -167,7 +167,7 @@
       if (cfg.pagespeedKey) params.set('key', cfg.pagespeedKey);
       const res = await fetch(`${API}?${params}`, { signal: ctrl.signal });
 
-      if (res.status === 429 || res.status === 403) throw new Error('druk');
+      if (res.status === 429 || res.status === 403 || res.status >= 500) throw new Error('druk');
       const data = await res.json().catch(() => ({}));
       if (!res.ok || data.error) throw new Error('niet-bereikbaar');
 
@@ -181,6 +181,7 @@
     } catch (err) {
       if (err.name === 'AbortError') fail('Dit duurt te lang. Probeer het later nog eens.', u);
       else if (err.message === 'druk') fail('Het is even te druk. Probeer het over een paar minuten opnieuw.', u);
+      else if (err instanceof TypeError) fail('De check werkt even niet. Controleer je internet of probeer het zo opnieuw.', u);
       else fail('Google kon deze site niet openen. Klopt het adres? Probeer het met of zonder www.');
     } finally {
       clearTimeout(timer);
