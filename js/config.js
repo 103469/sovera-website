@@ -11,5 +11,5 @@ window.SOVERA = {
   formEndpoint: 'https://formsubmit.co/soverawebdesign@gmail.com',
 
   // Google PageSpeed API-sleutel (met referrer-beperking op soverawebdesign.nl). Leeg = zonder sleutel, met weinig checks per dag.
-  pagespeedKey: ''
+  pagespeedKey: 'AIzaSyB5OBH1PLMks6X0iUpJHeLsrGvYL0x5CZI'
 };
