@@ -8,7 +8,10 @@ window.SOVERA = {
   whatsapp: '31630743596',
 
   // Adres waar het contactformulier naartoe gaat, bijv. een Formspree-link 'https://formspree.io/f/xxxx'
-  formEndpoint: 'https://formsubmit.co/ajax/61bd845908d7e31e221ebd29f20aa735',
+  formEndpoint: 'https://api.web3forms.com/submit',
+
+  // Web3Forms-sleutel (mag openbaar, is gemaakt voor op de site)
+  formKey: '66bd99e8-5687-43b1-9cbd-1c206b4f66ee',
 
   // Google PageSpeed API-sleutel (met referrer-beperking op soverawebdesign.nl). Leeg = zonder sleutel, met weinig checks per dag.
   pagespeedKey: 'AIzaSyB5OBH1PLMks6X0iUpJHeLsrGvYL0x5CZI'

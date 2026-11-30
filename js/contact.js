@@ -73,11 +73,11 @@
       Interesse: picked.length ? picked.join(', ') : 'Niet aangegeven',
       Bericht: form.elements['bericht'] ? form.elements['bericht'].value.trim() : '',
       Pagina: location.pathname,
-      _subject: 'Nieuwe aanvraag via de Sovera-site' + (zaak ? ': ' + zaak : ''),
-      _template: 'table',
-      _captcha: 'false'
+      access_key: cfg.formKey,
+      subject: 'Nieuwe aanvraag via de Sovera-site' + (zaak ? ': ' + zaak : ''),
+      from_name: 'Sovera-site'
     };
-    if (/@/.test(data['Telefoon of e-mail'])) data._replyto = data['Telefoon of e-mail'];
+    if (/@/.test(data['Telefoon of e-mail'])) data.replyto = data['Telefoon of e-mail'];
     button.disabled = true;
     setStatus('Bezig met versturen...');
     const ctrl = new AbortController();
