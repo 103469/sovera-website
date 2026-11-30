@@ -74,7 +74,7 @@ h2 em{font-style:var(--emst);color:var(--a2);font-weight:var(--emw)}
 .facts b{display:block;font:var(--hw) 40px/1 var(--fh);color:var(--qa)}
 .ph{aspect-ratio:3/2;background:var(--a3);display:grid;place-items:center;color:var(--mc);font:600 15px/1.4 var(--fb);text-align:center;padding:20px;position:relative;overflow:hidden;border-radius:var(--pr)}
 .ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px)}
-.ph span{position:relative}
+.ph span{position:relative}.hasimg::before,.hasimg>span,.hasimg>.mono{display:none}
 .gal{display:grid;grid-template-columns:2fr 1fr;gap:14px}.gal .ph:first-child{grid-row:span 2;aspect-ratio:auto;min-height:100%}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
 .cbox{background:var(--cbg);border:1px solid var(--line);padding:30px;border-radius:var(--pr)}
@@ -112,11 +112,11 @@ footer{padding:36px 0 100px;color:var(--mute);font-size:14px;border-top:1px soli
 <div class="stats" id="stats" hidden></div>
 <section class="sec"><div class="wrap"><p class="kick">Wat wij doen</p><h2 id="svcH"></h2><p class="sub">Vraag gerust naar de mogelijkheden en prijzen. We denken met je mee.</p><div id="svc"></div></div></section>
 <section class="sec alt"><div class="wrap quote"><blockquote id="quote"></blockquote><div class="facts" id="facts2"></div></div></section>
-<section class="sec"><div class="wrap"><p class="kick">Binnenkijken</p><h2>Zo ziet het <em>eruit</em></h2><p class="sub">Hier komen jullie eigen foto's: de zaak, het team en jullie werk.</p><div class="gal" id="gal"></div></div></section>
+<section class="sec"><div class="wrap"><p class="kick">Binnenkijken</p><h2>Zo ziet het <em>eruit</em></h2><p class="sub">Dit zijn voorbeeldfoto's. Op jullie echte site komen jullie eigen foto's: de zaak, het team en jullie werk.</p><div class="gal" id="gal"></div></div></section>
 <section class="sec" id="contact" style="padding-top:0"><div class="wrap"><p class="kick">Contact</p><h2>Langskomen <em>of bellen</em></h2><p class="sub">Bel even of loop binnen. We helpen je graag.</p>
   <div class="contact"><div class="cbox"><dl id="facts"></dl><div class="cta" id="cBtns"></div></div><a class="map" id="map" target="_blank" rel="noopener"><span><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bekijk op Google Maps</span></a></div>
 </div></section>
-<footer><div class="wrap"><span id="foot"></span> · Voorbeeldwebsite gemaakt door <a href="https://soverawebdesign.nl" target="_blank" rel="noopener">Sovera</a>. Teksten, foto's, prijzen en openingstijden maken we samen met jullie.</div></footer>
+<footer><div class="wrap"><span id="foot"></span> · Voorbeeldwebsite gemaakt door <a href="https://soverawebdesign.nl" target="_blank" rel="noopener">Sovera</a>. Teksten, foto's, prijzen en openingstijden maken we samen met jullie. Voorbeeldfoto's: Unsplash.</div></footer>
 <div class="bar" id="bar"></div>
 <script>
 {
@@ -147,6 +147,22 @@ const P={
  Rijschool:['vak','',['Slagen in','één keer.'],'Rustige instructeurs, duidelijke lessen en een plan dat bij jou past.','Lessen en pakketten',[['Proefles','Kennismaken en kijken wat je nodig hebt.'],['Rijlessen','In je eigen tempo.'],['Pakketten','Voordelig, met examen erbij.'],['Examentraining','Klaar voor de grote dag.'],['Opfriscursus','Weer zelfverzekerd op de weg.'],['Theorie','Tips om te slagen.']]]
 };
 const d=P[b]||['vak','',['Vakwerk','in de buurt.'],'Persoonlijke service en vakmanschap. Kom langs of bel ons.','Wat wij doen',[['Persoonlijk advies','We denken met je mee.'],['Vakmanschap','Jarenlange ervaring.'],['Snel geholpen','Korte wachttijd.'],['Eerlijke prijs','Geen verrassingen.'],['In de buurt','Makkelijk te bereiken.'],['Vaste klanten','Die komen terug.']]];
+const FOTO={Kleermaker:['1633655442356-ab2dbc69c772','1718184021018-d2158af6b321','1536867520774-5b4f2628a69b','1497997092403-f091fcf5b6c4'],
+Schoenmaker:['1777904257871-13b96905467e','1721755563962-7177a7b2e817','1759662232622-6c0754a379f4','1778411702575-96069ca747ef'],
+Nagelstudio:['1632345031435-8727f6897d53','1604654894610-df63bc536371','1775500835259-d3b3f6d6e2f2','1610992015762-45dca7fa3a85'],
+Schoonheidssalon:['1761718210089-ba3bb5ccb54f','1616394584738-fc6e612e71b9','1596462502278-27bfdc403348','1781450090585-1a511b7066d9'],
+Grillroom:['1530469912745-a215c6b256ea','1603360946369-dc9bb6258143','1555939594-58d7cb561ad1','1699728088614-7d1d4277414b'],
+Snackbar:['1630384060421-cb20d0e0649d','1518013431117-eb1465fa5752','1598679253544-2c97992403ea','1762303441992-ab59156602a4'],
+Bakker:['1568254183919-78a4f43a2877','1623334044303-241021148842','1773492136203-7d3decae79aa','1587241321921-91a834d6d191'],
+Bloemist:['1777138203981-8513ee875cd4','1642751652611-bb9a7cad58a3','1780892057871-a58ab617718f','1775743093104-d8e53e5ed250'],
+Pedicure:['1787651344170-c2f81514934d','1519419451778-14599a49ec41','1779636198585-658170ee0283','1664643411326-6c589531be3c'],
+Hondentrimsalon:['1772437883387-8076cf660c65','1534361960057-19889db9621e','1588943211346-0908a1fb0b01','1561037404-61cd46aa615b'],
+Telefoonreparatie:['1550041473-d296a3a8a18a','1782671987176-a9b521bcf296','1639776738932-956082f0b704','1611396000732-f8c9a933424f'],
+Fietsenmaker:['1676531356064-0a527118baf4','1675798227643-da319f8ee8f7','1767193315630-6a6683df1186','1562615193-cbeef074a501'],
+Rijschool:['1630406144797-821be1f35d75','1764588224022-ef99db06bde0','1527593167147-e9c94a5883e6','1516862523118-a3724eb136d7']};
+const us=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+const fotos=FOTO[b]||null;
+function bgPhoto(elm,url){const im=new Image();im.onload=()=>{elm.style.backgroundImage=`url("${url}")`;elm.style.backgroundSize='cover';elm.style.backgroundPosition='center';elm.classList.add('hasimg')};im.src=url}
 const th=TH[d[0]];
 let css='';th.f.forEach(fam=>FONTS[fam].forEach(([file,w,st])=>{css+=`@font-face{font-family:${fam};src:url(${BASE}fonts/${file}.woff2) format('woff2');font-weight:${w};font-style:${st||'normal'};font-display:swap}`}));
 css+=`:root{--fh:${th.f[0]},Georgia,serif;--fb:${th.f[1]},system-ui,sans-serif;${Object.entries(th.v).map(([k,v])=>k+':'+v).join(';')}}`;
@@ -163,7 +179,7 @@ $('lead').textContent=d[3];
 if(r&&s){$('rate').hidden=false;$('stars').textContent='★'.repeat(Math.round(s))+'☆'.repeat(5-Math.round(s));$('rateTxt').textContent=sterren+' uit '+r+' Google-reviews'}
 const mono=(n.match(/[A-Za-zÀ-ÿ0-9]/)||['S'])[0].toUpperCase();
 if(d[1]==='barber'){$('hero').classList.add('photo');const bg=$('bgimg');bg.hidden=false;bg.style.backgroundImage=`url(${BASE}demos/foto/barber-hero.jpg)`;$('vis').remove()}
-else{const v=$('vis');const shape=el('div',d[0]==='warm'?'arch':'box');shape.appendChild(el('div','mono',mono));v.appendChild(shape);
+else{const v=$('vis');const shape=el('div',d[0]==='warm'?'arch':'box');shape.appendChild(el('div','mono',mono));v.appendChild(shape);if(fotos)bgPhoto(shape,us(fotos[0],1100));
   if(r){if(d[0]==='vak'){const f=el('div','flag');f.appendChild(el('b','',String(r)));f.appendChild(document.createTextNode('Google-reviews van tevreden klanten'));v.appendChild(f)}
   else{const bd=el('div','badge');bd.appendChild(el('b','',sterren?sterren+'★':String(r)));bd.appendChild(document.createTextNode(r+' reviews'));v.appendChild(bd)}}}
 if(d[0]==='vak'){const S=$('stats');S.hidden=false;[[r||'–','Google-reviews'],[sterren?sterren+'★':'–','gemiddelde score'],[city||'Lokaal','vlakbij'],['Bel','direct geholpen']].forEach(([x,y])=>{const c=el('div');c.appendChild(el('b','',String(x)));c.appendChild(el('span','',y));S.appendChild(c)})}
@@ -174,7 +190,7 @@ else{sv.className='menu';d[5].forEach(([t1,p])=>{const c=el('div','mi'),rw=el('d
 const qb=$('quote');qb.textContent=r?`${r} klanten gaven ons gemiddeld `:'Bij ons word je ';qb.appendChild(el('em','',r?sterren+' sterren.':'persoonlijk geholpen.'));
 const F2=$('facts2');[[r?String(r):'100%',r?'reviews op Google':'persoonlijke aandacht'],[city||'In de buurt','makkelijk te bereiken']].forEach(([x,y])=>{const c=el('div');c.appendChild(el('b','',x));c.appendChild(document.createTextNode(y));F2.appendChild(c)});
 const G=$('gal');const ph=d[1]==='barber'?['barber-zaak','barber-fade','barber-scheer']:null;
-['De zaak','Ons werk','Het team'].forEach((lab,i)=>{const c=el('div','ph');if(ph){c.style.backgroundImage=`url(${BASE}demos/foto/${ph[i]}.jpg)`;c.style.backgroundSize='cover';c.style.backgroundPosition='center'}else c.appendChild(el('span','','Foto: '+lab.toLowerCase()));G.appendChild(c)});
+['De zaak','Ons werk','Het team'].forEach((lab,i)=>{const c=el('div','ph');if(ph){c.style.backgroundImage=`url(${BASE}demos/foto/${ph[i]}.jpg)`;c.style.backgroundSize='cover';c.style.backgroundPosition='center'}else{c.appendChild(el('span','','Foto: '+lab.toLowerCase()));if(fotos)bgPhoto(c,us(fotos[i+1],i?700:1200))}G.appendChild(c)});
 const dig=t.replace(/\D/g,''),tel=dig.length>=9?'tel:'+dig:'',mob=/^06\d{8}$/.test(dig);
 const maps='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n+' '+a);
 ['navCall','cCall'].forEach(i=>{if(tel)$(i).href=tel});$('cRoute').href=maps;$('map').href=maps;
