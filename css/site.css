@@ -626,3 +626,4 @@ button{font:inherit}
 .form{background:var(--ink3);box-shadow:inset 0 0 0 1px var(--line-d),0 50px 100px -40px rgba(0,0,0,.7)}
 .form .field input,.form .field textarea{background:var(--ink2)}
 .story .contact-line{grid-column:1/-1;align-self:start}
+.contact+.check{border-top:1px solid var(--line-d)}
