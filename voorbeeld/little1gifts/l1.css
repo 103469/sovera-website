@@ -199,3 +199,23 @@ fieldset{border:0;margin:0;padding:0}
 .rv figcaption{color:var(--mute);font-size:14.5px}
 .retour{font-size:14px;color:var(--mute);margin:0 0 4px}
 @media(max-width:720px){.rv__grid{grid-template-columns:1fr}}
+/* v9: roze uit het logo, rondere hoeken, feestelijk kerstblok */
+:root{--roze:#C2266F;--roze-l:#FCE6F1;--r:14px}
+.btn{border-radius:10px}
+.tag{border-radius:99px;background:var(--roze-l);color:var(--roze)}
+.card .price{color:var(--roze)}
+.price--ask{color:var(--roze)}
+.eyebrow{color:var(--roze)}
+.col span{border-radius:10px}
+.hero2__img,.gal__main,.maat__img,.over__img{border-radius:20px}
+.steps li::before{background:var(--roze-l);color:var(--roze)}
+.keur{border-color:var(--roze-l)}
+.rv__score b{color:var(--roze)}
+.kerst{background:#5A1A2C;color:#FBEFF2}
+.kerst h2,.kerst .card h3{color:#FFF6F7}
+.kerst .sec__head p{color:#EBCBD3}
+.kerst .eyebrow{color:#F4B6C8}
+.kerst .more{color:#FFF6F7}
+.kerst .card .price{color:#FFD3DF}
+.kerst .tag{background:#FFF6F7;color:#5A1A2C}
+.kerst .card__img{background:#6E2638}
