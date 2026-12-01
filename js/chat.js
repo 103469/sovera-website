@@ -243,7 +243,7 @@
     save();
   }
   function greet() {
-    bot('Hoi! Ik ben de <b>automatische assistent</b> van Sovera. Ik vertel je wat een website kost, hoe lang het duurt en wat je krijgt. Voor al het andere pak ik Jayden erbij.', [C.prijs, C.krijg, C.duur, C.plan], 250);
+    bot('Hoi! Ik ben de <b>automatische assistent</b> van Sovera. Ik vertel je hoe het werkt, hoe lang het duurt en wat je krijgt. Voor al het andere pak ik Jayden erbij.', [C.prijs, C.krijg, C.duur, C.plan], 250);
   }
   function restore() {
     var s = load();
