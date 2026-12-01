@@ -14,7 +14,7 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spac
 .hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;gap:24px;height:76px}
 .logo img{height:46px;width:auto}
-.nav{display:flex;gap:4px;margin:0 auto;flex-wrap:wrap}
+.nav{display:flex;gap:2px;margin:0 auto;flex-wrap:nowrap;white-space:nowrap}
 .nav a{text-decoration:none;font-size:15px;padding:8px 12px;border-radius:99px;color:var(--ink)}
 .nav a:hover{background:var(--soft)}
 .icons{display:flex;gap:4px}
@@ -147,7 +147,7 @@ fieldset{border:0;margin:0;padding:0}
 .desc h2{font-size:30px;margin-bottom:14px}
 .desc p{color:var(--mute)}
 /* mobiel */
-@media(max-width:980px){
+@media(max-width:1120px){
  .nav{display:none}.menu{display:grid}
  .hd .wrap{justify-content:space-between}
  .nav.open{display:flex;position:fixed;inset:76px 0 0;background:#fff;flex-direction:column;padding:16px 24px;gap:0;overflow-y:auto}
