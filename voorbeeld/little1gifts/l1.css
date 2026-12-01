@@ -187,3 +187,4 @@ fieldset{border:0;margin:0;padding:0}
 .col span{border-radius:4px}
 @media(max-width:1120px){.subnav{border:0}.subnav .nav.open{justify-content:flex-start;padding:16px 24px}.hero2__img{aspect-ratio:4/3}.hero2{padding-top:40px}}
 .demo{font-size:11.5px;padding:6px 10px}
+@media(max-width:520px){.col span{font-size:13.5px;padding:8px 12px;left:8px;right:8px;bottom:8px}}
