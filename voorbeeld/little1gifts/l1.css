@@ -219,3 +219,13 @@ fieldset{border:0;margin:0;padding:0}
 .kerst .card .price{color:#FFD3DF}
 .kerst .tag{background:#FFF6F7;color:#5A1A2C}
 .kerst .card__img{background:#6E2638}
+/* v10: mobiele kop rustiger */
+@media(max-width:520px){
+ .bar{font-size:13px;padding:8px 12px}.bar__x{display:none}
+ .hd>.wrap{height:64px;gap:8px}
+ .logo img{height:34px}
+ .icons{gap:0}.icons .acc{display:none}
+ .icons a,.menu{width:40px;height:40px}
+ .icons svg,.menu svg{width:21px;height:21px}
+ .nav.open{inset:64px 0 0}
+}
