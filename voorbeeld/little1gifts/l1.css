@@ -11,7 +11,7 @@ h1,h2,h3{font-family:Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.
 .bar{background:var(--lila);color:var(--ink);font-size:14px;text-align:center;padding:9px 16px}
 .bar b{font-weight:600}
 /* kop */
-.hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.hd{position:sticky;top:0;z-index:20;background:#FFFFFF;border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;gap:24px;height:84px}
 
 .subnav{border-top:1px solid var(--line)}
