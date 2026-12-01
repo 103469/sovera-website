@@ -679,3 +679,5 @@ button{font:inherit}
   .plan--side .plan__price{font-size:46px}
   .foot__big{font-size:clamp(60px,17vw,250px)}
 }
+/* mobiel menu: blur op de kopbalk maakt van .top het kader voor fixed kinderen, dan krimpt het menu tot 40px */
+@media (max-width:960px){.menu-open .top{-webkit-backdrop-filter:none;backdrop-filter:none}.nav{height:calc(100dvh - 70px);overflow-y:auto}}
