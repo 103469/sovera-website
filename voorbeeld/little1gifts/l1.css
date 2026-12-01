@@ -12,7 +12,7 @@ h1,h2,h3{font-family:Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.
 .bar b{font-weight:600}
 /* kop */
 .hd{position:sticky;top:0;z-index:20;background:#FFFFFF;border-bottom:1px solid var(--line)}
-.hd .wrap{display:flex;align-items:center;gap:24px;height:84px}
+.hd>.wrap{display:flex;align-items:center;gap:24px;height:84px}
 
 .subnav{border-top:1px solid var(--line)}
 .subnav .nav{justify-content:center;margin:0;padding:6px 0}
@@ -152,7 +152,7 @@ fieldset{border:0;margin:0;padding:0}
 /* mobiel */
 @media(max-width:1120px){
  .nav{display:none}.menu{display:grid}
- .hd .wrap{justify-content:space-between}
+ .hd>.wrap{justify-content:space-between}
  .nav.open{display:flex;position:fixed;inset:84px 0 0;background:#fff;flex-direction:column;padding:16px 24px;gap:0;overflow-y:auto}
  .nav.open a{font-size:20px;padding:14px 0;border-bottom:1px solid var(--line);border-radius:0}
  .hero .wrap,.maat .wrap,.over .wrap,.pdp{grid-template-columns:1fr;gap:32px}
