@@ -30,30 +30,6 @@
   if (top) top.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
   toggleTop();
 
-  // 3. Prijscalculator
-  const calc = document.querySelector('[data-calc]');
-  if (calc) {
-    const q = (s) => calc.querySelector(s);
-    let pages = 1;
-    const euro = (n) => '€' + n.toLocaleString('nl-NL');
-    function update() {
-      const base = q('[data-calc-start]').checked ? 299 : 499;
-      const once = base + (pages - 1) * 149;
-      const month = Number(q('[data-calc-onderhoud]').value);
-      q('[data-calc-pages]').textContent = pages;
-      q('[data-calc-min]').disabled = pages <= 1;
-      q('[data-calc-plus]').disabled = pages >= 5;
-      q('[data-calc-once]').textContent = euro(once);
-      q('[data-calc-month]').textContent = month ? euro(month) : 'geen';
-      q('[data-calc-year]').textContent = euro(once + month * 12);
-    }
-    q('[data-calc-min]').addEventListener('click', (e) => { e.preventDefault(); pages = Math.max(1, pages - 1); update(); });
-    q('[data-calc-plus]').addEventListener('click', (e) => { e.preventDefault(); pages = Math.min(5, pages + 1); update(); });
-    q('[data-calc-onderhoud]').addEventListener('change', update);
-    q('[data-calc-start]').addEventListener('change', update);
-    update();
-  }
-
   // 4. Knoppen met data-interest vinken alvast de juiste interesse aan in het formulier
   function preselect(value) {
     document.querySelectorAll('input[name="interesse"]').forEach((box) => { if (box.value === value) box.checked = true; });

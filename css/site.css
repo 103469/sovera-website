@@ -167,7 +167,7 @@ button{font:inherit}
 .pp__col--met figcaption{color:var(--lime)}
 .pp__col--met{margin-top:56px}
 .ph{background:#fff;color:#202124;border-radius:30px;padding:8px;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 40px 80px -30px rgba(0,0,0,.85);overflow:hidden}
-.pp__col--nu .ph{opacity:.72}
+.pp__col--nu .ph{filter:grayscale(1)}
 .ph__img{height:150px;border-radius:22px 22px 8px 8px;background:#E8EAED center/cover}
 .ph__img--leeg{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#F1F3F4 0 10px,#E8EAED 10px 20px)}
 .ph__img--leeg span{font-size:13px;color:#80868B;font-weight:600}
@@ -281,6 +281,7 @@ button{font:inherit}
 .callrow span:nth-child(3){background:#fff;color:var(--ink)}
 .callrow svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .callrow small{font-weight:500;font-size:14px;opacity:.7}
+.callrow span:nth-child(2) small{opacity:1}
 
 /* ---------- OVER ONS ---------- */
 .crew{background:var(--ink);padding:140px 0}
@@ -333,6 +334,7 @@ button{font:inherit}
 .plan--main .plan__price{font-size:clamp(96px,11vw,168px)}
 .plan--side .plan__price{font-size:56px}
 .plan__price small{font-size:17px;font-weight:500;letter-spacing:0;color:var(--mute)}
+.plan--side .plan__price small{color:var(--mute-d)}
 .plan__price .was{font-size:.32em;font-weight:600;letter-spacing:-.02em;color:#7C837C;text-decoration-thickness:3px}
 .plan__price .from{font-size:.32em}
 .plan__note{margin:0 0 24px;color:var(--mute-d);font-size:16px}
@@ -469,7 +471,7 @@ button{font:inherit}
 .foot__big{font-size:clamp(90px,22vw,330px);font-weight:800;letter-spacing:-.07em;line-height:.8;margin:90px 0 30px;color:var(--ink3);display:flex;align-items:center;user-select:none}
 .foot__big svg{width:.66em;height:.66em;fill:var(--ink4);margin-right:.12em;flex:none}
 .foot__legal{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;color:var(--mute);padding-top:24px;border-top:1px solid var(--line-d)}
-.foot__legal a{color:var(--mute)}
+.foot__legal a{color:var(--mute);display:inline-block;padding:4px 0}
 
 /* dock (mobiel) en terug-naar-boven */
 .dock{display:none}

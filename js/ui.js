@@ -36,34 +36,4 @@
     items.forEach((el) => io.observe(el));
   }
 
-  // Wisselend woord in de kop: "Jouw kapsalon / snackbar / ..."
-  const rot = document.querySelector('.rotator');
-  if (rot && !reduce) {
-    const words = [...rot.children];
-    let i = 0;
-    setInterval(() => {
-      const cur = words[i];
-      i = (i + 1) % words.length;
-      const next = words[i];
-      cur.classList.remove('is-on');
-      cur.classList.add('is-out');
-      next.classList.remove('is-out');
-      next.classList.add('is-on');
-      setTimeout(() => cur.classList.remove('is-out'), 600);
-    }, 2400);
-  }
-
-  // Telefoon in de hero kantelt een beetje mee met de muis (alleen op desktop)
-  const stage = document.querySelector('.stage');
-  const phone = stage && stage.querySelector('.phone');
-  if (phone && !reduce && window.matchMedia('(pointer: fine)').matches) {
-    stage.addEventListener('pointermove', (e) => {
-      const r = stage.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5;
-      const y = (e.clientY - r.top) / r.height - 0.5;
-      phone.style.animation = 'none';
-      phone.style.transform = `rotateY(${-14 + x * 14}deg) rotateX(${6 - y * 10}deg)`;
-    });
-    stage.addEventListener('pointerleave', () => { phone.style.transform = ''; phone.style.animation = ''; });
-  }
 })();

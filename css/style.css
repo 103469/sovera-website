@@ -863,11 +863,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 :root{
   --paper:#EFEBE2;--ink:#0C100E;--ink-2:#25302A;--muted:#5C625D;--line:#DDD7CA;--line-2:#CFC8B9;
   --night:#0C100E;--night-2:#131916;--night-3:#1B221E;--on-night:#EFEBE2;--on-night-muted:#A0A69F;
-  --lime:#3F9D74;--lime-2:#2F865F;--lime-ink:#04140D;--accent-text:#2F865F;
+  --lime:#3F9D74;--lime-2:#2F865F;--lime-ink:#04140D;--accent-text:#236B4C;
   --f-display:Schibsted,system-ui,-apple-system,sans-serif;--f-body:Schibsted,system-ui,-apple-system,sans-serif;--f-mono:Schibsted,system-ui,sans-serif;
 }
 h1,h2,h3{letter-spacing:-.04em}
 .eyebrow,.label{font-weight:600;letter-spacing:.06em}
+.nav a:not(.btn){color:#C8C4BB}
 
 /* monkeytest 30-11: leesbaarheid en tikvlakken op telefoon */
 @media (max-width:600px){.label,.demo__note{font-size:12px}.foot__links a{display:inline-block;padding:10px 0}}
