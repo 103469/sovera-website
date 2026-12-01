@@ -188,3 +188,14 @@ fieldset{border:0;margin:0;padding:0}
 @media(max-width:1120px){.subnav{border:0}.subnav .nav.open{justify-content:flex-start;padding:16px 24px}.hero2__img{aspect-ratio:4/3}.hero2{padding-top:40px}}
 .demo{font-size:11.5px;padding:6px 10px}
 @media(max-width:520px){.col span{font-size:13.5px;padding:8px 12px;left:8px;right:8px;bottom:8px}}
+.kerst{background:#F4EAF7}
+.reviews .rv__head{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.rv__score{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 18px}
+.rv__score b{font-size:40px;line-height:1}.rv__score span{font-size:14px;color:var(--mute);line-height:1.35}
+.reviews h2{font-size:clamp(28px,3vw,38px)}
+.rv__grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:22px}
+.rv{margin:0;background:var(--soft);border-radius:var(--r);padding:24px}
+.rv blockquote{margin:0 0 12px;font-size:19px;line-height:1.45}
+.rv figcaption{color:var(--mute);font-size:14.5px}
+.retour{font-size:14px;color:var(--mute);margin:0 0 4px}
+@media(max-width:720px){.rv__grid{grid-template-columns:1fr}}
