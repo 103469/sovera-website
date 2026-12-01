@@ -13,7 +13,7 @@ h1,h2,h3{font-family:Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.
 /* kop */
 .hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;gap:24px;height:84px}
-.hd .wrap>.nav{display:none}
+
 .subnav{border-top:1px solid var(--line)}
 .subnav .nav{justify-content:center;margin:0;padding:6px 0}
 .logo img{height:46px;width:auto}
