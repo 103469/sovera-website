@@ -26,7 +26,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit}
 ::selection{background:var(--lime);color:var(--ink)}
-:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+:focus-visible{outline:3px solid var(--lime2);outline-offset:3px}
 .wrap{max-width:1320px;margin:0 auto;padding:0 48px}
 .skip{position:absolute;left:-9999px;top:8px;z-index:200;background:var(--lime);color:var(--ink);padding:10px 14px;font-weight:700}
 .skip:focus{left:8px}
@@ -655,3 +655,9 @@ button{font:inherit}
 
 /* monkeytest 30-11: leesbaarheid en tikvlakken op telefoon */
 @media (max-width:600px){.label,.demo__note{font-size:12px}.foot__links a{display:inline-block;padding:10px 0}}
+
+/* taste-pass 1 dec: geen scroll-fades buiten de hero, één knoppenpaar, koppen onder de h1, niks breder dan het scherm */
+.js .reveal:not(.hero .reveal){opacity:1;transform:none;transition:none}
+.contact .h2{font-size:clamp(44px,5.6vw,84px)}
+.foot__big{font-size:clamp(60px,22vw,330px)}
+.hero{overflow-x:clip}
