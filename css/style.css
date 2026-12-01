@@ -872,3 +872,6 @@ h1,h2,h3{letter-spacing:-.04em}
 
 /* monkeytest 30-11: leesbaarheid en tikvlakken op telefoon */
 @media (max-width:600px){.label,.demo__note{font-size:12px}.foot__links a{display:inline-block;padding:10px 0}}
+/* logo: woordmerk in Fraunces cursief (dec 2026) */
+@font-face{font-family:SoveraLogo;src:url(../fonts/fraunces-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+.wordmark{font-family:SoveraLogo,Georgia,serif!important;font-style:italic;font-weight:400!important;letter-spacing:-.01em;font-size:1.75rem}

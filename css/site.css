@@ -681,3 +681,8 @@ button{font:inherit}
 }
 /* mobiel menu: blur op de kopbalk maakt van .top het kader voor fixed kinderen, dan krimpt het menu tot 40px */
 @media (max-width:960px){.menu-open .top{-webkit-backdrop-filter:none;backdrop-filter:none}.nav{height:calc(100dvh - 70px);overflow-y:auto}}
+/* logo: woordmerk in Fraunces cursief (dec 2026) */
+@font-face{font-family:SoveraLogo;src:url(../fonts/fraunces-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+.wordmark,.foot__big{font-family:SoveraLogo,Georgia,serif;font-style:italic;font-weight:400}
+.wordmark{letter-spacing:-.01em;font-size:1.18em}
+.foot__big{letter-spacing:-.03em;line-height:.9}
