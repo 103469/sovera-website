@@ -661,3 +661,21 @@ button{font:inherit}
 .contact .h2{font-size:clamp(44px,5.6vw,84px)}
 .foot__big{font-size:clamp(60px,22vw,330px)}
 .hero{overflow-x:clip}
+
+/* 1 dec: alles een maat kleiner op desktop (mobiel heeft eigen maten) */
+@media (min-width:961px){
+  body{font-size:17px}
+  .lead{font-size:18px}
+  .h1{font-size:clamp(46px,6.6vw,104px)}
+  .hero .h1{font-size:clamp(46px,6vw,92px)}
+  .h2,.contact .h2{font-size:clamp(36px,4.4vw,64px)}
+  .h3{font-size:clamp(24px,2.2vw,32px)}
+  .proj__info .h3{font-size:clamp(28px,2.4vw,38px)}
+  .hero{padding-top:120px}
+  .work,.find,.make,.get,.crew,.how,.prices,.check,.faqs{padding-top:104px;padding-bottom:104px}
+  .work{padding-bottom:76px}
+  .contact{padding:104px 0 90px}
+  .plan--main .plan__price{font-size:clamp(72px,8vw,124px)}
+  .plan--side .plan__price{font-size:46px}
+  .foot__big{font-size:clamp(60px,17vw,250px)}
+}
