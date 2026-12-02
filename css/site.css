@@ -704,3 +704,13 @@ button{font:inherit}
 /* 2 dec: de kop in de hero staat er meteen, de rest van de hero faded nog rustig in */
 .js .hero h1.reveal,.js .hero .h1.reveal{opacity:1;transform:none;transition:none}
 .member p+p{margin-top:.75em}
+
+/* hero: alleen de laptop, geen telefoon */
+.comp__phone{display:none!important}
+.comp__browser{left:0;right:0}
+@media (max-width:960px){.comp__browser{left:auto;right:auto;width:100%}}
+@media (max-width:600px){
+  .comp{display:block;padding:4px 0 24px}
+  .comp::before{display:none}
+  .comp__browser{display:block;position:relative;width:100%;height:auto;aspect-ratio:16/11}
+}
