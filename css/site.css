@@ -700,3 +700,6 @@ button{font:inherit}
 .foot__links>div{display:grid;gap:10px;align-content:start}
 .foot__links a[aria-current=page]{color:var(--on-night)}
 @media (max-width:760px){.bneeds{grid-template-columns:1fr;gap:14px}.bneed{padding:24px}.bprose{margin-top:28px;font-size:17px}}
+
+/* 2 dec: de kop in de hero staat er meteen, de rest van de hero faded nog rustig in */
+.js .hero h1.reveal,.js .hero .h1.reveal{opacity:1;transform:none;transition:none}
