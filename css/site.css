@@ -859,3 +859,41 @@ body{color:#F3EEE3}
 .foot__brand{grid-column:1/span 5}
 .foot__brand .wordmark{font-size:34px;color:var(--lime)}
 .foot__brand p{margin:12px 0 0;max-width:34ch;color:var(--mute);font-size:16px;line-height:1.5}
+
+/* v13: voorbeelden compact */
+.projs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
+.projs .proj{display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;gap:0}
+.projs .proj>*{grid-column:auto!important;order:0!important}
+.projs .proj__vis{padding:0 0 28px}
+.projs .proj__browser .shot{height:300px}
+.projs .proj__browser:hover .shot img{transform:translateY(calc(-100% + 300px))}
+.projs .proj__phone,.projs .proj--r .proj__phone{left:auto;right:14px;width:96px;height:200px;border-radius:18px;padding:5px}
+.projs .proj__phone .scr{border-radius:13px}
+.projs .proj__info .h3{font-size:clamp(26px,2.2vw,32px);margin:8px 0 4px}
+.projs .proj__type{margin:0 0 12px;font-size:15px}
+.projs .proj__info p{margin:0 0 14px}
+.projs .feats{margin:0 0 18px}
+.projs .feats li{font-size:13px;padding:6px 10px}
+.work__note{margin-top:32px}
+@media (max-width:960px){
+  .projs{grid-template-columns:minmax(0,1fr);gap:0;margin-top:24px}
+  .projs .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:28px;padding:28px 0;border-top:1px solid var(--line-l)}
+  .projs .proj__browser .shot{height:240px}
+  .projs .proj__browser:hover .shot img{transform:none}
+}
+@media (max-width:600px){
+  .projs .proj{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start;padding:22px 0}
+  .projs .proj__browser{display:none}
+  .projs .proj__vis{padding:0}
+  .projs .proj__phone,.projs .proj--r .proj__phone{position:relative;right:auto;left:auto;bottom:auto;width:104px;height:214px}
+  .projs .proj:hover .proj__phone{transform:none}
+  .projs .proj__type{display:none}
+  .projs .proj__info .h3{font-size:24px;margin:4px 0 6px}
+  .projs .proj__info p{font-size:15px;margin:0 0 12px}
+  .projs .feats{display:none}
+  .projs .proj__info .btn{min-height:44px;padding:10px 16px;font-size:15px}
+}
+@media (min-width:961px){
+  .projs .proj__info{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+  .projs .proj__info .btn{margin-top:auto}
+}
