@@ -772,3 +772,7 @@ button{font:inherit}
   .other__price{grid-column:1;justify-self:stretch;justify-content:space-between;margin-top:8px;font-size:16px}
 }
 @media (max-width:380px){.offer__price{font-size:88px}}
+.offer__price small{display:block;font-size:17px;font-weight:600;letter-spacing:0;color:#A0A69F;margin-bottom:10px;line-height:1}
+.offer__list li.offer__extra{counter-increment:none;margin-top:12px;padding:18px 20px;border:1px dashed rgba(239,235,226,.28);border-radius:16px;grid-template-columns:1fr}
+.offer__list li.offer__extra::before{content:none}
+.offer__list li.offer__extra b{color:var(--lime)}
