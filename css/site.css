@@ -776,3 +776,25 @@ button{font:inherit}
 .offer__list li.offer__extra{counter-increment:none;margin-top:12px;padding:18px 20px;border:1px dashed rgba(239,235,226,.28);border-radius:16px;grid-template-columns:1fr}
 .offer__list li.offer__extra::before{content:none}
 .offer__list li.offer__extra b{color:var(--lime)}
+
+/* aanbodblok: diepgroen + crème i.p.v. neon op zwart */
+.offer{background:#1F3A2D;color:#F3EEE3;--o-line:rgba(243,238,227,.16);--o-mute:#B8C3B9;--o-acc:#E6D3AE}
+.offer__for{color:var(--o-acc)}
+.offer__price small,.offer__sub,.offer__anchor,.offer__list small,.offer__steps li{color:var(--o-mute)}
+.offer__anchor{border:0}
+.offer__list li{border-top-color:var(--o-line)}
+.offer__list li::before{color:var(--o-acc)}
+.offer__list li.offer__extra{border-color:rgba(243,238,227,.3)}
+.offer__list li.offer__extra b{color:var(--o-acc)}
+.offer__steps{border-top-color:var(--o-line)}
+.offer__steps b{color:#F3EEE3}
+.offer__steps li::before{border-color:rgba(243,238,227,.35);color:#F3EEE3}
+.offer__steps li:last-child::before{background:var(--o-acc);border-color:var(--o-acc);color:#1F3A2D}
+.offer .btn{background:#F3EEE3;color:#14241C;border-color:#F3EEE3}
+.offer .btn:hover{background:#fff;color:#14241C}
+.offer :focus-visible{outline-color:#F3EEE3}
+@media (max-width:960px){
+  .offer__list li:not(.offer__extra) small{display:none}
+  .offer__list li{padding:13px 0}
+  .offer__list b{font-size:16px}
+}
