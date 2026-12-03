@@ -798,3 +798,19 @@ button{font:inherit}
   .offer__list li{padding:13px 0}
   .offer__list b{font-size:16px}
 }
+
+/* ===== Huisstijl dec 2026: diepgroen + crème + zand (i.p.v. zwart + fel groen) ===== */
+:root{
+  --ink:#1F3A2D;--ink2:#244234;--ink3:#2B4B3C;--ink4:#345846;
+  --night:#1F3A2D;--night-2:#244234;--night-3:#2B4B3C;--on-night:#F3EEE3;--on-night-muted:#B8C3B9;
+  --lime:#E6D3AE;--lime2:#C9B285;--lime-ink:#1F3A2D;
+  --line-d:rgba(243,238,227,.16);
+  --text-dark:#14241C;--mute:#AEB8AF;
+}
+body{color:#F3EEE3}
+/* knoppen op lichte achtergrond: diepgroen met crème tekst */
+.work .btn:not(.btn--ghost),.get .btn:not(.btn--ghost),.how .btn:not(.btn--ghost),.faqs .btn:not(.btn--ghost),.prices .btn:not(.btn--ghost),.make .btn:not(.btn--ghost){background:var(--ink);color:#F3EEE3}
+/* tekst op lichte vlakken iets donkerder dan het groen van de vlakken */
+.work,.get,.how,.faqs,.prices,.make{color:var(--text-dark)}
+.offer{background:var(--ink)}
+.prices .offer .btn{background:#F3EEE3;color:#14241C}.prices .offer .btn:hover{background:#fff}
