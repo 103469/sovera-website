@@ -814,3 +814,22 @@ body{color:#F3EEE3}
 .work,.get,.how,.faqs,.prices,.make{color:var(--text-dark)}
 .offer{background:var(--ink)}
 .prices .offer .btn{background:#F3EEE3;color:#14241C}.prices .offer .btn:hover{background:#fff}
+
+/* subpagina's: privacy, voorwaarden, 404 */
+.page-hero{background:var(--ink);color:#F3EEE3;padding:170px 0 80px}
+.page-hero .crumbs{margin:0 0 18px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.page-hero .crumbs a{color:var(--lime);text-decoration:none;display:inline-block;padding:10px 0}
+.page-hero .crumbs a:hover{text-decoration:underline}
+.page-hero h1{margin:0}
+.page-hero .hl{color:var(--lime)}
+.page-hero__lead{max-width:520px;margin:22px 0 0;color:#C8D0C9;font-size:19px}
+.page-hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.page-hero--404{min-height:70vh;display:flex;align-items:center}
+.legal-sec{background:var(--paper);color:var(--text-dark);padding:90px 0 120px}
+.legal{max-width:720px;font-size:17px;line-height:1.65}
+.legal h2{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin:48px 0 12px}
+.legal h2:first-child{margin-top:0}
+.legal p,.legal ul{margin:0 0 14px;color:#2B3A31}
+.legal ul{padding-left:20px}
+.legal li{margin-bottom:8px}
+@media (max-width:960px){.page-hero{padding:130px 0 56px}.legal-sec{padding:60px 0 90px}.legal h2{font-size:22px;margin-top:38px}.page-hero__cta .btn{flex:1 1 100%}}
