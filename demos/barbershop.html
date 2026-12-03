@@ -59,7 +59,7 @@ h1,h2,h3{text-wrap:balance}
 .burger{display:none;width:48px;height:48px;border:1px solid var(--line);background:transparent;color:var(--cream);cursor:pointer;font-size:18px}
 
 /* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding-top:150px}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 9s var(--ease) forwards}
 @keyframes zoom{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,11,.75) 0%,rgba(14,13,11,.1) 32%,rgba(14,13,11,.55) 66%,rgba(14,13,11,.97) 100%)}
@@ -247,7 +247,11 @@ details p{margin:0 0 24px;color:#4E483F;max-width:600px}
  .menu.open{transform:none;visibility:visible;transition:transform .5s var(--ease)}.menu a{font-family:Bodoni,serif;font-size:42px;text-decoration:none;padding:4px 0}
  .hide-m{display:none}
  .hero::after{background:linear-gradient(180deg,rgba(14,13,11,.7) 0%,rgba(14,13,11,.3) 28%,rgba(14,13,11,.82) 58%,rgba(14,13,11,.98) 100%)}
- .hero .wrap{grid-template-columns:1fr;gap:20px;padding-bottom:100px}
+ .hero{padding-top:124px}
+ .hero .wrap{grid-template-columns:1fr;gap:18px;padding-bottom:36px}
+ .hero h1{font-size:clamp(46px,13vw,64px)}
+ .hero p{margin-bottom:22px}
+ .gchip{margin-top:16px}
  .zaak,.prices,.team,.stamp,.book,.rev,.faq,.visit{padding:84px 0}
  .zaak .wrap,.book .wrap,.rev .wrap,.faq .wrap,.visit .wrap,.stamp .wrap{grid-template-columns:minmax(0,1fr);gap:44px}
  .pair{height:440px}
