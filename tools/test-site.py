@@ -54,7 +54,7 @@ CHECK_JS = r"""
   const W = innerWidth, res = {wide: document.documentElement.scrollWidth - W, out: [], overlap: [], small: [], imgs: [], links: []};
   const vis = e => {
     if (e.closest('details:not([open])') && !e.closest('summary')) return false;
-    if (e.closest('[hidden],[aria-hidden=true] svg')) return false;
+    if (e.closest('[hidden],[aria-hidden=true] svg,.skip,.skip-link,.sr-only,.visually-hidden')) return false;
     for (let n = e; n && n !== document.body; n = n.parentElement) {
       const cs = getComputedStyle(n);
       if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return false;
@@ -203,6 +203,8 @@ def main():
                     lines.append(f'  {k} ({len(uniq)}):')
                     lines += [f'    - {x}' for x in uniq[:12]]
                     if len(uniq) > 12: lines.append(f'    ... en {len(uniq) - 12} meer')
+                    full = os.path.join(OUT, f'{slug}__alles.txt')
+                    with open(full, 'a') as fh: fh.write(k + '\n' + '\n'.join('  ' + x for x in uniq) + '\n')
                 if not problems: lines.append('  OK')
                 fails += n
                 print('\n'.join(lines), flush=True)

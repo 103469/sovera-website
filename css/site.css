@@ -714,3 +714,12 @@ button{font:inherit}
   .comp::before{display:none}
   .comp__browser{display:block;position:relative;width:100%;height:auto;aspect-ratio:16/11}
 }
+
+/* tikdoelen minstens 44px op telefoon en tablet */
+@media (max-width:1100px){
+  .foot__links a{display:inline-block;padding:10px 0}
+  .foot__legal a{padding:12px 0}
+  .nav .tel,header a.tel{display:inline-flex;align-items:center;min-height:44px}
+  .contact__direct .tel{display:inline-block;padding-top:6px}
+}
+.bkick{margin:0 0 16px!important;line-height:1.3}
