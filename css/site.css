@@ -853,3 +853,9 @@ body{color:#F3EEE3}
   .duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:36px!important}
   .duo>*{grid-column:auto!important}
 }
+
+/* v13: kortere homepage */
+.find{background:var(--ink3)}
+.foot__brand{grid-column:1/span 5}
+.foot__brand .wordmark{font-size:34px;color:var(--lime)}
+.foot__brand p{margin:12px 0 0;max-width:34ch;color:var(--mute);font-size:16px;line-height:1.5}
