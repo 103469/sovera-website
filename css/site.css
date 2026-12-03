@@ -833,3 +833,13 @@ body{color:#F3EEE3}
 .legal ul{padding-left:20px}
 .legal li{margin-bottom:8px}
 @media (max-width:960px){.page-hero{padding:130px 0 56px}.legal-sec{padding:60px 0 90px}.legal h2{font-size:22px;margin-top:38px}.page-hero__cta .btn{flex:1 1 100%}}
+
+/* afwisseling in kopblokken: niet elk blok kop-links + tekstje-rechts */
+@media (min-width:961px){
+  .get__head{align-items:start;row-gap:22px}
+  .get__head>div{grid-column:1/span 9!important}
+  .get__head p{grid-column:1/span 6;grid-row:2;font-size:21px;line-height:1.5;color:#3A4A40}
+  .crew__head{display:block;text-align:center;max-width:860px;margin-left:auto;margin-right:auto}
+  .crew__head .h2{margin:0 auto}
+  .crew__head p{max-width:600px;margin:22px auto 0;font-size:19px}
+}
