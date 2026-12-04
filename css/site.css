@@ -953,7 +953,7 @@ body{background:#fff;color:var(--text-dark)}
 
 /* v14b: donkerblauw */
 :root{--ink:#14213D;--ink2:#1A2A4D;--ink3:#22365E;--ink4:#2C4270;--night:#14213D;--night-2:#1A2A4D;--night-3:#22365E;--lime:#14213D;--lime2:#22365E}
-.hero .h1 .hl{color:#183076}
+.hero .h1 .hl{color:#14213D}
 /* knoppen op donkerblauwe vlakken: wit */
 .prices .offer .btn,.form .btn--dark,.form .btn{background:#fff;color:#14213D}
 .prices .offer .btn:hover{background:#E8ECF5}
@@ -962,4 +962,4 @@ body{background:#fff;color:var(--text-dark)}
 .offer__steps li:last-child::before{background:#fff;border-color:#fff;color:#14213D}
 .foot__brand .wordmark{color:#fff}
 .dock__a--main{background:#fff!important;color:#14213D!important}
-::selection{background:#183076;color:#fff}
+::selection{background:#14213D;color:#fff}
